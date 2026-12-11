@@ -1,0 +1,4 @@
+# Raw clips, extracted frames, contact sheets and the local tool environment stay private.
+# R04/protocol: archive clips privately until reuse rights are confirmed.
+*
+!.gitignore
