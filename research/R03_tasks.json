@@ -1,0 +1,151 @@
+[
+  {
+    "id": "TASK01",
+    "title": "Reconcile existing clips and attempt history",
+    "phase": "R04",
+    "owner": "UNASSIGNED",
+    "suggested_role": "Researcher A",
+    "priority": "required",
+    "due_date": null,
+    "estimated_hours": 4,
+    "estimate_basis": "Illustrative scheduling allowance; replace with observed pilot throughput before making commitments",
+    "dependencies": [],
+    "inputs": "Original files, prompts and provider records",
+    "deliverables": "Private inventory, hashes and attempt ledger",
+    "acceptance_criteria": "All files matched or explicitly flagged as unmapped",
+    "status": "pending",
+    "evidence_of_completion": null
+  },
+  {
+    "id": "TASK02",
+    "title": "Verify rights, credit cap and model versions",
+    "phase": "R04",
+    "owner": "UNASSIGNED",
+    "suggested_role": "Researcher A",
+    "priority": "required",
+    "due_date": null,
+    "estimated_hours": 3,
+    "estimate_basis": "Illustrative scheduling allowance; replace with observed pilot throughput before making commitments",
+    "dependencies": [],
+    "inputs": "Provider records and intended use",
+    "deliverables": "Access and rights register",
+    "acceptance_criteria": "Each model has a recorded decision for collection and release",
+    "status": "pending",
+    "evidence_of_completion": null
+  },
+  {
+    "id": "TASK03",
+    "title": "Calibrate numeric criteria and score independent pilot",
+    "phase": "R05",
+    "owner": "UNASSIGNED",
+    "suggested_role": "Both researchers",
+    "priority": "required",
+    "due_date": null,
+    "estimated_hours": 8,
+    "estimate_basis": "Illustrative scheduling allowance; replace with observed pilot throughput before making commitments",
+    "dependencies": [
+      "TASK01",
+      "TASK02"
+    ],
+    "inputs": "Controls and pilot clips",
+    "deliverables": "Calibration records, pilot disagreements and thresholds",
+    "acceptance_criteria": "Known-valid and deliberately altered cases distinguished",
+    "status": "pending",
+    "evidence_of_completion": null
+  },
+  {
+    "id": "TASK04",
+    "title": "Freeze protocol and approve run order",
+    "phase": "R05",
+    "owner": "UNASSIGNED",
+    "suggested_role": "Project lead",
+    "priority": "required",
+    "due_date": null,
+    "estimated_hours": 3,
+    "estimate_basis": "Illustrative scheduling allowance; replace with observed pilot throughput before making commitments",
+    "dependencies": [
+      "TASK03"
+    ],
+    "inputs": "Pilot, cap and protocol",
+    "deliverables": "Dated freeze and versioned design roster",
+    "acceptance_criteria": "Scope and stopping rules approved",
+    "status": "pending",
+    "evidence_of_completion": null
+  },
+  {
+    "id": "TASK05",
+    "title": "Collect and log planned requests",
+    "phase": "P10",
+    "owner": "UNASSIGNED",
+    "suggested_role": "Researcher A",
+    "priority": "required",
+    "due_date": null,
+    "estimated_hours": 8,
+    "estimate_basis": "Illustrative scheduling allowance; replace with observed pilot throughput before making commitments",
+    "dependencies": [
+      "TASK04"
+    ],
+    "inputs": "Approved run order",
+    "deliverables": "Request ledger and raw files",
+    "acceptance_criteria": "Every issued request accounted for",
+    "status": "pending",
+    "evidence_of_completion": null
+  },
+  {
+    "id": "TASK06",
+    "title": "Track and independently score clips",
+    "phase": "P10",
+    "owner": "UNASSIGNED",
+    "suggested_role": "Both researchers",
+    "priority": "required",
+    "due_date": null,
+    "estimated_hours": 24,
+    "estimate_basis": "Illustrative scheduling allowance; replace with observed pilot throughput before making commitments",
+    "dependencies": [
+      "TASK05"
+    ],
+    "inputs": "Blinded clips and frozen rubric",
+    "deliverables": "Ratings and measurements",
+    "acceptance_criteria": "Two independent ratings or documented missingness",
+    "status": "pending",
+    "evidence_of_completion": null
+  },
+  {
+    "id": "TASK07",
+    "title": "Analyze and reconcile evidence",
+    "phase": "R06",
+    "owner": "UNASSIGNED",
+    "suggested_role": "Researcher B",
+    "priority": "required",
+    "due_date": null,
+    "estimated_hours": 10,
+    "estimate_basis": "Illustrative scheduling allowance; replace with observed pilot throughput before making commitments",
+    "dependencies": [
+      "TASK06"
+    ],
+    "inputs": "Validated ledgers",
+    "deliverables": "Reproducible tables, plots and run manifest",
+    "acceptance_criteria": "Counts reconcile and units agree with scoring keys",
+    "status": "pending",
+    "evidence_of_completion": null
+  },
+  {
+    "id": "TASK08",
+    "title": "Write, review and prepare authorized release",
+    "phase": "R07–R14",
+    "owner": "UNASSIGNED",
+    "suggested_role": "Project lead",
+    "priority": "required",
+    "due_date": null,
+    "estimated_hours": 16,
+    "estimate_basis": "Illustrative scheduling allowance; replace with observed pilot throughput before making commitments",
+    "dependencies": [
+      "TASK07"
+    ],
+    "inputs": "Verified outputs",
+    "deliverables": "Manuscript and response matrix",
+    "acceptance_criteria": "Claims traced, permissions confirmed and approval recorded",
+    "status": "pending",
+    "evidence_of_completion": null
+  }
+]
