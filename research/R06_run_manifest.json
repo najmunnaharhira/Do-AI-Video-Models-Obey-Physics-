@@ -1,0 +1,94 @@
+{
+  "run_id": "RUN-2026-12-21T12:47:08.435888+00:00",
+  "status": "passed",
+  "python": "3.11.9",
+  "base_commit": "34b1cc7a0253cc3709acb82995aa5779f1d093f2",
+  "command": "python research/tools/checkpoint.py --media PRIVATE_FOLDER --record",
+  "input_sha256": {
+    "R04_raw_manifest.json": "1a47cecb5c79edde5c7759580e508e60f444f90de66ec3bc11a8ad3f89dbcdbc",
+    "data/archive_screening.json": "a8d2174a662e21fbc314b71741426fdd02684d8bf1045a946b042eb5bee73c8b",
+    "data/proposed_order.json": "ae65923858c819f1d008054469e9d22ffb161bff318c63f4c8937ae7b6b3f987",
+    "tools/checkpoint.py": "f9bbc2f91339498de79fe2ff0e8e0b009f5d9cfd970388c59dd722182417dc3e",
+    "data/attempts.csv": "d3ec47933fd147084a2cd555e9a7c5420b724cd3e7c89440507b20c0d76e9c62",
+    "data/ratings.csv": "e36f862c3c1c2736ef79f347a5bd451beba6afe80ad45364b603c89b0dc9327b",
+    "data/measurements.csv": "5f7e02fb1c527c73c3a95e3bf7a3a9d9c942e5d1e248d9943e7403c282e9f308"
+  },
+  "results": {
+    "archive": {
+      "files": 62,
+      "folders": 10,
+      "seconds": 1994.972,
+      "methods": {
+        "Local grid": 34,
+        "Drive frames": 28
+      },
+      "eligible": 0,
+      "hashes_rechecked": [
+        "ARCH-001",
+        "ARCH-002",
+        "ARCH-003",
+        "ARCH-004",
+        "ARCH-005",
+        "ARCH-006",
+        "ARCH-007",
+        "ARCH-008",
+        "ARCH-009",
+        "ARCH-010",
+        "ARCH-011",
+        "ARCH-012",
+        "ARCH-013",
+        "ARCH-014",
+        "ARCH-015",
+        "ARCH-016",
+        "ARCH-017",
+        "ARCH-018",
+        "ARCH-020",
+        "ARCH-046",
+        "ARCH-047",
+        "ARCH-049",
+        "ARCH-050",
+        "ARCH-051",
+        "ARCH-052",
+        "ARCH-054",
+        "ARCH-055",
+        "ARCH-056",
+        "ARCH-057",
+        "ARCH-058",
+        "ARCH-059",
+        "ARCH-060",
+        "ARCH-061",
+        "ARCH-062"
+      ]
+    },
+    "formula_controls": {
+      "M01": [
+        0.0,
+        0.25
+      ],
+      "M02": [
+        0.0,
+        0.25
+      ],
+      "M03": [
+        0.0,
+        0.1
+      ],
+      "M05": [
+        0.0,
+        0.2
+      ],
+      "O01_degrees": [
+        0,
+        10
+      ]
+    },
+    "main_slots": 264,
+    "pilot_slots": 24,
+    "attempts": 0,
+    "ratings": 0,
+    "measurements": 0
+  },
+  "output_sha256": {
+    "data/pilot_order.json": "0f044bc939ef1934969bc10c57dcbf3dc7086310ec5967da41a819dd697fa9af"
+  }
+}

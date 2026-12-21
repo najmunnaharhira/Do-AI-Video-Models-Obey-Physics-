@@ -4,6 +4,8 @@
 
 The [archive manuscript excerpt](37_manuscript.md) documents the feasibility finding. The [22 draft prompts](22_generation_prompts.md) and [randomized schedule](data/proposed_order.json) are ready for pilot planning. The proposed schedule includes 264 main requests, with no requests issued from it.
 
+See the [current handoff](../HANDOFF.md), [provider register](R04_licences.md), [numerical checks and pilot](R05_pilot_report.md) and [manuscript audit](R07_claim_ledger.md).
+
 | Start here | What it contains |
 |---|---|
 | [Literature review](06_thematic_review.md) and [evidence matrix](04_evidence_matrix_batch_1.md) | Ten primary studies, exact locators, reported evidence and limits |

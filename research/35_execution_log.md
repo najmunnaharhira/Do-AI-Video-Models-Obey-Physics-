@@ -10,7 +10,7 @@ test_counts (test_study.Checks.test_counts) ... ok
 test_inventory (test_study.Checks.test_inventory) ... ok
 
 ----------------------------------------------------------------------
-Ran 2 tests in 0.053s
+Ran 2 tests in 0.063s
 
 OK
 ```

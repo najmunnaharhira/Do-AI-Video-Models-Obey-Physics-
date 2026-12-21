@@ -30,8 +30,8 @@
     "inputs": "Provider records and intended use",
     "deliverables": "Access and rights register",
     "acceptance_criteria": "Each model has a recorded decision for collection and release",
-    "status": "pending",
-    "evidence_of_completion": null
+    "status": "pending account evidence",
+    "evidence_of_completion": "R04_licences.md"
   },
   {
     "id": "TASK03",
@@ -50,8 +50,8 @@
     "inputs": "Controls and pilot clips",
     "deliverables": "Calibration records, pilot disagreements and thresholds",
     "acceptance_criteria": "Known-valid and deliberately altered cases distinguished",
-    "status": "pending",
-    "evidence_of_completion": null
+    "status": "formula checks passed, video pilot pending",
+    "evidence_of_completion": "R05_pilot_report.md"
   },
   {
     "id": "TASK04",
@@ -126,8 +126,8 @@
     "inputs": "Validated ledgers",
     "deliverables": "Reproducible tables, plots and run manifest",
     "acceptance_criteria": "Counts reconcile and units agree with scoring keys",
-    "status": "pending",
-    "evidence_of_completion": null
+    "status": "archive checks complete, controlled analysis pending",
+    "evidence_of_completion": "R06_run_manifest.json"
   },
   {
     "id": "TASK08",
@@ -145,7 +145,7 @@
     "inputs": "Verified outputs",
     "deliverables": "Manuscript and response matrix",
     "acceptance_criteria": "Claims traced, permissions confirmed and approval recorded",
-    "status": "pending",
-    "evidence_of_completion": null
+    "status": "feasibility draft reviewed internally, main manuscript pending",
+    "evidence_of_completion": "R07_claim_ledger.md"
   }
 ]

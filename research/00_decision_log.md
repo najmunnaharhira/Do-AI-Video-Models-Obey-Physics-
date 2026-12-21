@@ -10,3 +10,5 @@ Version 0.1 · P00/P01 · append subsequent entries with the superseded ID and r
 D004 — 10 December 2026. The author authorized public scholarly discovery, superseding D002. Ten papers were selected for targeted synthesis. D005 — The author retained the multi-phenomenon comparison and will provide existing clips later. No generation, spending or release authorized by this decision.
 
 D006 — 20 December 2026. Screened 62 archived exports. Retain five practice examples and count the repeated coffee sequence once for training. Zero exports entered the controlled analysis. See [validation](36_results_and_validation.md).
+
+D007 — Archive screening preceded protocol freeze. All 62 exports stay outside the prospective study. The provisional 24-slot calibration plan uses M01, F01 and O01, with a separate seed from the main design. See [pilot report](R05_pilot_report.md).

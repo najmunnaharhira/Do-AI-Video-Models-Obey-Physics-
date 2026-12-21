@@ -1,0 +1,20 @@
+# Manuscript evidence and internal review
+
+R07–R12 · preliminary review of the archive manuscript. This is an internal audit. Independent review and submission are pending.
+
+| Claim | Basis | Permitted interpretation |
+|---|---|---|
+| C011 · 62 files, ten folders, 1,994.972 s | [Run manifest](R06_run_manifest.json), archive counts and sum of playback durations in data/archive_screening.json | Archive coverage only. Total runtime counts repeated scenes. |
+| C012 · zero eligible | Count of primary_eligible values in the same run. [Screening decisions](R04_screening.md) | Eligibility for this particular controlled comparison. The count cannot estimate physical failure rates. |
+| C013 · repeated pour | ARCH-053–057, [time windows](36_results_and_validation.md) and tools/compare_pours.py | Visual similarity across five exports. Four available files reproduced the reported differences against 055, including its zero self-comparison. Editing history remains unknown. |
+| C014 · thin measurement coverage | ARCH-028 wet surface, ARCH-026 vehicle occlusion, ARCH-055 opaque cup | Post hoc training examples. Limit statements to visible events. |
+| C015 · synthetic checks | [Control table](R05_pilot_report.md) and tools/checkpoint.py | Arithmetic verification. No claim of human reliability or generator performance. |
+
+## Review issues
+
+- REV-01, critical for the main question. Original prompts and failed requests are missing. Use prospective records to establish both arms and their denominators.
+- REV-02, major. Frame subsampling can miss brief events. The manuscript now reports the two screening modes and the number of files covered by each. Obtain independent verification before finalizing eligibility claims.
+- REV-03, major. Multiple edited exports can share footage. The manuscript identifies the five-file cluster. Avoid treating it as five independent trials.
+- REV-04, pending author decision. Confirm author roles, venue, permissions, declarations and data availability. Final peer responses, cover letter and submission depend on an actual target and completed results.
+
+The archive paper can be circulated internally as a feasibility draft. The controlled research question remains open.

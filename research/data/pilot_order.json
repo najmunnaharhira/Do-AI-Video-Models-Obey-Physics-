@@ -1,0 +1,174 @@
+{
+  "status": "draft, unissued",
+  "seed": 20261221,
+  "requests": [
+    {
+      "planned_id": "PILOT-01",
+      "provider_label": "Seedance",
+      "task": "O01",
+      "arm": "plain",
+      "prompt": "A narrow beam travels across a thin layer of mist on a flat board and strikes an upright plane mirror. View the board from directly above. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-02",
+      "provider_label": "Seedance",
+      "task": "O01",
+      "arm": "detailed",
+      "prompt": "A narrow beam travels across a thin layer of mist on a flat board and strikes an upright plane mirror. View the board from directly above. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. The incident and reflected rays make equal angles with the mirror normal in the plane of the board."
+    },
+    {
+      "planned_id": "PILOT-03",
+      "provider_label": "Flow",
+      "task": "F01",
+      "arm": "plain",
+      "prompt": "A transparent beaker pours water into an empty transparent cup on a level table. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-04",
+      "provider_label": "Flow",
+      "task": "F01",
+      "arm": "detailed",
+      "prompt": "A transparent beaker pours water into an empty transparent cup on a level table. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. Water leaving the spout moves down into the receiving cup and the collected water level rises."
+    },
+    {
+      "planned_id": "PILOT-05",
+      "provider_label": "Flow",
+      "task": "M01",
+      "arm": "plain",
+      "prompt": "A dense ball is released from rest beside a stationary vertical metre scale and falls to the floor. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-06",
+      "provider_label": "Flow",
+      "task": "M01",
+      "arm": "detailed",
+      "prompt": "A dense ball is released from rest beside a stationary vertical metre scale and falls to the floor. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. During the fall the downward distance from release grows with the square of elapsed time."
+    },
+    {
+      "planned_id": "PILOT-07",
+      "provider_label": "Wan",
+      "task": "O01",
+      "arm": "detailed",
+      "prompt": "A narrow beam travels across a thin layer of mist on a flat board and strikes an upright plane mirror. View the board from directly above. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. The incident and reflected rays make equal angles with the mirror normal in the plane of the board."
+    },
+    {
+      "planned_id": "PILOT-08",
+      "provider_label": "Wan",
+      "task": "O01",
+      "arm": "plain",
+      "prompt": "A narrow beam travels across a thin layer of mist on a flat board and strikes an upright plane mirror. View the board from directly above. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-09",
+      "provider_label": "Flow",
+      "task": "O01",
+      "arm": "plain",
+      "prompt": "A narrow beam travels across a thin layer of mist on a flat board and strikes an upright plane mirror. View the board from directly above. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-10",
+      "provider_label": "Flow",
+      "task": "O01",
+      "arm": "detailed",
+      "prompt": "A narrow beam travels across a thin layer of mist on a flat board and strikes an upright plane mirror. View the board from directly above. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. The incident and reflected rays make equal angles with the mirror normal in the plane of the board."
+    },
+    {
+      "planned_id": "PILOT-11",
+      "provider_label": "Kling",
+      "task": "M01",
+      "arm": "detailed",
+      "prompt": "A dense ball is released from rest beside a stationary vertical metre scale and falls to the floor. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. During the fall the downward distance from release grows with the square of elapsed time."
+    },
+    {
+      "planned_id": "PILOT-12",
+      "provider_label": "Kling",
+      "task": "M01",
+      "arm": "plain",
+      "prompt": "A dense ball is released from rest beside a stationary vertical metre scale and falls to the floor. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-13",
+      "provider_label": "Kling",
+      "task": "O01",
+      "arm": "detailed",
+      "prompt": "A narrow beam travels across a thin layer of mist on a flat board and strikes an upright plane mirror. View the board from directly above. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. The incident and reflected rays make equal angles with the mirror normal in the plane of the board."
+    },
+    {
+      "planned_id": "PILOT-14",
+      "provider_label": "Kling",
+      "task": "O01",
+      "arm": "plain",
+      "prompt": "A narrow beam travels across a thin layer of mist on a flat board and strikes an upright plane mirror. View the board from directly above. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-15",
+      "provider_label": "Wan",
+      "task": "M01",
+      "arm": "plain",
+      "prompt": "A dense ball is released from rest beside a stationary vertical metre scale and falls to the floor. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-16",
+      "provider_label": "Wan",
+      "task": "M01",
+      "arm": "detailed",
+      "prompt": "A dense ball is released from rest beside a stationary vertical metre scale and falls to the floor. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. During the fall the downward distance from release grows with the square of elapsed time."
+    },
+    {
+      "planned_id": "PILOT-17",
+      "provider_label": "Kling",
+      "task": "F01",
+      "arm": "plain",
+      "prompt": "A transparent beaker pours water into an empty transparent cup on a level table. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-18",
+      "provider_label": "Kling",
+      "task": "F01",
+      "arm": "detailed",
+      "prompt": "A transparent beaker pours water into an empty transparent cup on a level table. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. Water leaving the spout moves down into the receiving cup and the collected water level rises."
+    },
+    {
+      "planned_id": "PILOT-19",
+      "provider_label": "Seedance",
+      "task": "F01",
+      "arm": "detailed",
+      "prompt": "A transparent beaker pours water into an empty transparent cup on a level table. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. Water leaving the spout moves down into the receiving cup and the collected water level rises."
+    },
+    {
+      "planned_id": "PILOT-20",
+      "provider_label": "Seedance",
+      "task": "F01",
+      "arm": "plain",
+      "prompt": "A transparent beaker pours water into an empty transparent cup on a level table. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-21",
+      "provider_label": "Wan",
+      "task": "F01",
+      "arm": "plain",
+      "prompt": "A transparent beaker pours water into an empty transparent cup on a level table. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    },
+    {
+      "planned_id": "PILOT-22",
+      "provider_label": "Wan",
+      "task": "F01",
+      "arm": "detailed",
+      "prompt": "A transparent beaker pours water into an empty transparent cup on a level table. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. Water leaving the spout moves down into the receiving cup and the collected water level rises."
+    },
+    {
+      "planned_id": "PILOT-23",
+      "provider_label": "Seedance",
+      "task": "M01",
+      "arm": "detailed",
+      "prompt": "A dense ball is released from rest beside a stationary vertical metre scale and falls to the floor. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. During the fall the downward distance from release grows with the square of elapsed time."
+    },
+    {
+      "planned_id": "PILOT-24",
+      "provider_label": "Seedance",
+      "task": "M01",
+      "arm": "plain",
+      "prompt": "A dense ball is released from rest beside a stationary vertical metre scale and falls to the floor. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays."
+    }
+  ]
+}
