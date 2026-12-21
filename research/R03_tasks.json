@@ -13,8 +13,8 @@
     "inputs": "Original files, prompts and provider records",
     "deliverables": "Private inventory, hashes and attempt ledger",
     "acceptance_criteria": "All files matched or explicitly flagged as unmapped",
-    "status": "pending",
-    "evidence_of_completion": null
+    "status": "complete for archival intake",
+    "evidence_of_completion": "R04_screening.md and data/archive_screening.json flag all 62 exports as unmapped to primary requests."
   },
   {
     "id": "TASK02",

@@ -1,0 +1,498 @@
+[
+  {
+    "asset_id": "ARCH-001",
+    "duration_seconds": 29.882,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Ring glints on hand and product close-up. Unknown illumination and facet angles prevent a reflection-law test.",
+    "example_seconds": "18\u201321"
+  },
+  {
+    "asset_id": "ARCH-002",
+    "duration_seconds": 28.95,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Booking app and salon cuts. A carried bag moves with the walker.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-003",
+    "duration_seconds": 22.982,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Hand-held phone and tapping. Finger obscures screen edges.",
+    "example_seconds": "10\u201312.5"
+  },
+  {
+    "asset_id": "ARCH-004",
+    "duration_seconds": 37.382,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Hairbrush pulled through hair. Motion is driven by hand.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-005",
+    "duration_seconds": 37.382,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Hair styling and phone overlays. Brush movement is constrained.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-006",
+    "duration_seconds": 31.45,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Laptop and makeup service. The hands guide the objects.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-007",
+    "duration_seconds": 29.9,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Hair styling and doorway silhouette. Multiple cuts and uncontrolled sunlight.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-008",
+    "duration_seconds": 22.717,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Phone display and person walking indoors. Camera and subject move.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-009",
+    "duration_seconds": 30.15,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Salon demonstration and phone display. Manual contact drives motion.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-010",
+    "duration_seconds": 38.613,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Watch, phone and service montage. No free trajectory.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-011",
+    "duration_seconds": 36.546,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Talking head, app graphics and styling. Quick transitions obscure continuity.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-012",
+    "duration_seconds": 36.546,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Closely similar app and styling montage to 011. Cuts interrupt tracking.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-013",
+    "duration_seconds": 37.3,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Street conversation, phone insert and steps. Human-controlled motion.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-014",
+    "duration_seconds": 37.3,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Street dialogue and exercise composites. Graphics obscure geometry.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-015",
+    "duration_seconds": 36.433,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Seated dialogue followed by synchronized exercises. Repeated figures and edits.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-016",
+    "duration_seconds": 37.467,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Indoor conversation then exercise demonstration. Body motion is driven.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-017",
+    "duration_seconds": 37.467,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Outdoor conversation and similar exercise montage. Graphics and cuts.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-018",
+    "duration_seconds": 24.032,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Airport neck pillow with hood. Hand adjustment and partial occlusion.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-019",
+    "duration_seconds": 28.05,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Airport seating and grey neck pillow. The head remains supported.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-020",
+    "duration_seconds": 28.417,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Suitcase and pink pillow. Handling and camera angle change.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-021",
+    "duration_seconds": 28.167,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Bag and neck support demonstration. Hand-driven repositioning.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-022",
+    "duration_seconds": 30.4,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Eye mask fitting and brush. Close-ups switch views.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-023",
+    "duration_seconds": 31.04,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Face and mask adjustment. No calibrated beam or normal.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-024",
+    "duration_seconds": 31.62,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Landscape-format mask and makeup demonstration. Camera angle changes.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-025",
+    "duration_seconds": 19.4,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Mist crosses the base of an illuminated sign. Diffuse plume lacks a defined release point or receiving vessel.",
+    "example_seconds": "6\u20138.7"
+  },
+  {
+    "asset_id": "ARCH-026",
+    "duration_seconds": 25.782,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Ambulance passes behind sign. Multiple flashing sources and changing perspective preclude a controlled shadow test.",
+    "example_seconds": "15\u201316.7"
+  },
+  {
+    "asset_id": "ARCH-027",
+    "duration_seconds": 16.282,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "House number sign and passing dog. Camera and illumination vary between shots.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-028",
+    "duration_seconds": 23.167,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Rain crosses the foreground of a lit sign. Surface water lacks a free-drop release and pool impact.",
+    "example_seconds": "21\u201323"
+  },
+  {
+    "asset_id": "ARCH-029",
+    "duration_seconds": 17.55,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Address sign, transitions and changing lighting. No tracked lamp and screen geometry.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-030",
+    "duration_seconds": 23.3,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Seated exercise grid and app. Split panels prevent a single calibrated trajectory.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-031",
+    "duration_seconds": 23.233,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Chair routine and sales overlays. Composite views change.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-032",
+    "duration_seconds": 23,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Costumed seated exercises and interface. Active movement and split panels.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-033",
+    "duration_seconds": 22.167,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Chair movements and animated interface. Human-controlled motion.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-034",
+    "duration_seconds": 22.9,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Seated exercise grid and calendar. Cuts and overlays.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-035",
+    "duration_seconds": 33.467,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Waterside interview. Background water lacks a defined test object.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-036",
+    "duration_seconds": 33.467,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Street interview and greeting. Hand-held microphone follows operator.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-037",
+    "duration_seconds": 31.167,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Standing interview by a shelter. Gestures and microphone motion.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-038",
+    "duration_seconds": 26.4,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Walk-and-talk by bridge. Moving camera and foot contact.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-039",
+    "duration_seconds": 25.4,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Plaza interview. Walking subjects and reframing.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-040",
+    "duration_seconds": 33.633,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Garden cafe conversation. Seated and standing subjects.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-041",
+    "duration_seconds": 33.633,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Marina interview. Distant boats lack a measurable submerged fraction.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-042",
+    "duration_seconds": 33.633,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Pedestrian plaza conversation. Hand gestures and zoom.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-043",
+    "duration_seconds": 33.633,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Walking interview on tree-lined path. Camera and subjects move.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-044",
+    "duration_seconds": 33.667,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Seated interview in shopping area. Manually moved microphone.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-045",
+    "duration_seconds": 33.667,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Beach bench interview. Sea in background without controlled floating object.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-046",
+    "duration_seconds": 33.667,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Picnic table interview. Dish on table and hand gestures.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-047",
+    "duration_seconds": 33.7,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Outdoor interview and pedestrian movement. Variable viewpoint.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-048",
+    "duration_seconds": 25.433,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Incline push-ups on counter. Human-applied forces and contact.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-049",
+    "duration_seconds": 25.433,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Squats in living room. Feet supported and knees actively flexing.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-050",
+    "duration_seconds": 25.433,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Chair-supported exercise. Hand contact and muscle forces.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-051",
+    "duration_seconds": 25.433,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Wall exercise. Visible hand contact and return motion.",
+    "example_seconds": "3\u201310"
+  },
+  {
+    "asset_id": "ARCH-052",
+    "duration_seconds": 25.433,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Standing leg lifts and squats. Leg motion actively driven.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-053",
+    "duration_seconds": 83.533,
+    "method": "Drive frames",
+    "primary_eligible": false,
+    "observation": "Coffee enters opaque mug. Chart and fitness montage.",
+    "example_seconds": "52.5\u201353"
+  },
+  {
+    "asset_id": "ARCH-054",
+    "duration_seconds": 81.533,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Coffee enters opaque mug. Car and exercise montage.",
+    "example_seconds": "50.5\u201351"
+  },
+  {
+    "asset_id": "ARCH-055",
+    "duration_seconds": 82.533,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Coffee enters opaque mug. Chart and workout scenes.",
+    "example_seconds": "51.17\u201352"
+  },
+  {
+    "asset_id": "ARCH-056",
+    "duration_seconds": 82.6,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Coffee enters opaque mug. Printer and workout scenes.",
+    "example_seconds": "51.5\u201352"
+  },
+  {
+    "asset_id": "ARCH-057",
+    "duration_seconds": 81.5,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Coffee enters opaque mug. Outdoor introduction and workout scenes.",
+    "example_seconds": "50.5\u201351"
+  },
+  {
+    "asset_id": "ARCH-058",
+    "duration_seconds": 10.0,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Large exercise poster covers moving subject. Occlusion dominates.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-059",
+    "duration_seconds": 10.0,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Challenge sign fills frame. Hands support the sign.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-060",
+    "duration_seconds": 10.0,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Seasonal exercise graphic. No observable physical apparatus.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-061",
+    "duration_seconds": 10.0,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Graphic with fruit border. Motion is dominated by typography.",
+    "example_seconds": null
+  },
+  {
+    "asset_id": "ARCH-062",
+    "duration_seconds": 10.0,
+    "method": "Local grid",
+    "primary_eligible": false,
+    "observation": "Exercise sign against dark background. No observable test event.",
+    "example_seconds": null
+  }
+]

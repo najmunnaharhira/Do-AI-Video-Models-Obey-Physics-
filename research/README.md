@@ -1,6 +1,8 @@
 # Do AI Video Models Obey Physics?
 
-**Current handoff · 11 December 2026.** The [Drive inventory](R04_raw_manifest.json) records 62 MP4 files across ten folders. Each of the three newest folders contains five files named V1 through V5. Source-generation histories and per-file prompts and model versions await identification.
+**20 December 2026.** All 62 archived exports were visually screened. Five representative clips can help train raters. Zero qualified for the controlled model comparison. See the [time-coded shortlist](36_results_and_validation.md) and [all 62 screening decisions](R04_screening.md).
+
+The [archive manuscript excerpt](37_manuscript.md) documents the feasibility finding. The [22 draft prompts](22_generation_prompts.md) and [randomized schedule](data/proposed_order.json) are ready for pilot planning. The proposed schedule includes 264 main requests, with no requests issued from it.
 
 | Start here | What it contains |
 |---|---|

@@ -14,8 +14,8 @@ Venue check used public publisher scope and article-type information. No venue c
 
 | Gate | Current status and evidence required |
 |---|---|
-| R04–R05, data and freeze | Pending actual assets, permissions, source history, rater allocation, numerical thresholds and controls. |
-| R06–R07, execution and manuscript | Software checks only. No empirical results, real figures, abstract of findings or claim about any accessed model. Use the prospective abstract and review for drafting. |
+| R04–R05, data and freeze | Archive screened. Pending controlled assets, permissions, source history, rater allocation, numerical thresholds and controls. |
+| R06–R07, execution and manuscript | Archive feasibility excerpt drafted. Controlled trial results, independent verification and final manuscript are pending. |
 | R08–R12, manuscript desk and peer review | Pending manuscript, data and selected venue. Independent reviewer should check source locators, calibration, denominator reconciliation, pseudoreplication, missingness and distinct pilot/archival/main cohorts. |
 | R13, revisions | Log each actual issue with location, original concern, change, evidence and re-review outcome. No reviewer statements should be invented. |
 | R14, release | Obtain author order, contributions, funding/conflicts, code/data rights, AI assistance disclosure, supervisor sign-off and explicit submission approval. Do not release identifiable or restricted files. |

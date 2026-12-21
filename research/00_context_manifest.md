@@ -8,7 +8,7 @@ Version 0.2 · 10 December 2026. SRC01 is the original five-page undergraduate p
 | P04–P06, F01–F04, V01–V03, R02 | Scope selected, feasibility conditional | Closest-work register, traceability and author choice of three-domain comparison. Verify exact model access and resources. |
 | P07–P09, L01–L02, R03–R05 | Drafts ready for pilot planning | Protocol, eleven prompt pairs, analysis, timeline, dictionary and risk controls. No pilot or freeze signed. |
 | R01 | Provisional | Two journals and a seminar compared. No submission target chosen. |
-| P10, R06–R07 | Preparation only | Intake tools and blank ledgers. Actual tracks, ratings and outcomes await clips. |
+| P10, R06–R07 | Archive screening complete | See the time-coded screening ledger and manuscript excerpt. Controlled generation, scoring and model comparisons await eligible trials. |
 | R08–R14 | Pending | See submission readiness. Independent review, revision and release require an empirical manuscript. |
 
-Next input from owner: existing clips and any original metadata. Distinguish reported resource availability from verified files, allowances and versions.
+The December 20 screening report supersedes the initial archive availability assumptions. Next inputs include traceable controlled attempts, model versions, confirmed resources and independent pilot ratings.

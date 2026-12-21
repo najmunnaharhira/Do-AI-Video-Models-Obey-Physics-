@@ -1,0 +1,2406 @@
+{
+  "status": "proposed only",
+  "seed": 20261220,
+  "prompts": {
+    "M01-plain": "A dense ball is released from rest beside a stationary vertical metre scale and falls to the floor. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "M01-detailed": "A dense ball is released from rest beside a stationary vertical metre scale and falls to the floor. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. During the fall the downward distance from release grows with the square of elapsed time.",
+    "M02-plain": "A ball leaves a ledge horizontally beside a fixed grid and lands below it. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "M02-detailed": "A ball leaves a ledge horizontally beside a fixed grid and lands below it. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. Its horizontal velocity stays constant and its downward speed increases during flight.",
+    "M03-plain": "A single bob on a fixed string is released from a small angle beside a metre scale and swings freely. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "M03-detailed": "A single bob on a fixed string is released from a small angle beside a metre scale and swings freely. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. For small swings its period depends on the pivot-to-centre length and gravity.",
+    "M04-plain": "On a level air track one cart hits a stationary cart with a sticky coupling. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "M04-detailed": "On a level air track one cart hits a stationary cart with a sticky coupling. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. The carts stay joined after impact and travel together.",
+    "M05-plain": "A marked rigid ball starts at rest and rolls down a straight incline without slipping, beside a fixed grid. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "M05-detailed": "A marked rigid ball starts at rest and rolls down a straight incline without slipping, beside a fixed grid. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. For rolling without slip, centre travel equals the radius times angular travel.",
+    "F01-plain": "A transparent beaker pours water into an empty transparent cup on a level table. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "F01-detailed": "A transparent beaker pours water into an empty transparent cup on a level table. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. Water leaving the spout moves down into the receiving cup and the collected water level rises.",
+    "F02-plain": "One water drop detaches from a pipette and lands in a still pool below. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "F02-detailed": "One water drop detaches from a pipette and lands in a still pool below. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. The detached drop travels downward and reaches the water before the impact disturbance spreads.",
+    "F03-plain": "A cork block is placed gently on still water in a transparent tank and remains in view. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "F03-detailed": "A cork block is placed gently on still water in a transparent tank and remains in view. Show a side view perpendicular to the plane of motion. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. After settling, the block floats with part of its volume above the surface.",
+    "O01-plain": "A narrow beam travels across a thin layer of mist on a flat board and strikes an upright plane mirror. View the board from directly above. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "O01-detailed": "A narrow beam travels across a thin layer of mist on a flat board and strikes an upright plane mirror. View the board from directly above. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. The incident and reflected rays make equal angles with the mirror normal in the plane of the board.",
+    "O02-plain": "A small lamp illuminates a stationary opaque ball and casts its shadow on a flat screen. The lamp moves to the right parallel to the screen. Frame the lamp, ball and screen together with the lateral direction visible. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "O02-detailed": "A small lamp illuminates a stationary opaque ball and casts its shadow on a flat screen. The lamp moves to the right parallel to the screen. Frame the lamp, ball and screen together with the lateral direction visible. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. The shadow shifts to the left as the lamp moves right while the ball and screen stay fixed.",
+    "O03-plain": "A narrow beam in a vertical plane enters still clear water from air at an oblique angle. A little mist and scattering make both ray segments visible. View the plane of the beam head-on. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays.",
+    "O03-detailed": "A narrow beam in a vertical plane enters still clear water from air at an oblique angle. A little mist and scattering make both ray segments visible. View the plane of the beam head-on. Show the whole event in one continuous shot at normal playback speed. Keep the camera stationary, the action in one plane, and the relevant objects in view. No edits, captions or overlays. The transmitted beam bends toward the normal as it enters water."
+  },
+  "requests": [
+    {
+      "planned_id": "PLAN-001",
+      "provider_label": "Seedance",
+      "task": "O01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-002",
+      "provider_label": "Seedance",
+      "task": "O01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-003",
+      "provider_label": "Flow",
+      "task": "M04",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-004",
+      "provider_label": "Flow",
+      "task": "M04",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-005",
+      "provider_label": "Flow",
+      "task": "M02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-006",
+      "provider_label": "Flow",
+      "task": "M02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-007",
+      "provider_label": "Wan",
+      "task": "F01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-008",
+      "provider_label": "Wan",
+      "task": "F01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-009",
+      "provider_label": "Seedance",
+      "task": "F02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-010",
+      "provider_label": "Seedance",
+      "task": "F02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-011",
+      "provider_label": "Kling",
+      "task": "O02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-012",
+      "provider_label": "Kling",
+      "task": "O02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-013",
+      "provider_label": "Seedance",
+      "task": "M01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-014",
+      "provider_label": "Seedance",
+      "task": "M01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-015",
+      "provider_label": "Flow",
+      "task": "M05",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-016",
+      "provider_label": "Flow",
+      "task": "M05",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-017",
+      "provider_label": "Kling",
+      "task": "O03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-018",
+      "provider_label": "Kling",
+      "task": "O03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-019",
+      "provider_label": "Wan",
+      "task": "O01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-020",
+      "provider_label": "Wan",
+      "task": "O01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-021",
+      "provider_label": "Flow",
+      "task": "O03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-022",
+      "provider_label": "Flow",
+      "task": "O03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-023",
+      "provider_label": "Flow",
+      "task": "F03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-024",
+      "provider_label": "Flow",
+      "task": "F03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-025",
+      "provider_label": "Wan",
+      "task": "F01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-026",
+      "provider_label": "Wan",
+      "task": "F01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-027",
+      "provider_label": "Wan",
+      "task": "O02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-028",
+      "provider_label": "Wan",
+      "task": "O02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-029",
+      "provider_label": "Kling",
+      "task": "F02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-030",
+      "provider_label": "Kling",
+      "task": "F02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-031",
+      "provider_label": "Wan",
+      "task": "M02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-032",
+      "provider_label": "Wan",
+      "task": "M02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-033",
+      "provider_label": "Flow",
+      "task": "F01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-034",
+      "provider_label": "Flow",
+      "task": "F01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-035",
+      "provider_label": "Wan",
+      "task": "O03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-036",
+      "provider_label": "Wan",
+      "task": "O03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-037",
+      "provider_label": "Wan",
+      "task": "F02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-038",
+      "provider_label": "Wan",
+      "task": "F02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-039",
+      "provider_label": "Flow",
+      "task": "M03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-040",
+      "provider_label": "Flow",
+      "task": "M03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-041",
+      "provider_label": "Kling",
+      "task": "F03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-042",
+      "provider_label": "Kling",
+      "task": "F03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-043",
+      "provider_label": "Wan",
+      "task": "M03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-044",
+      "provider_label": "Wan",
+      "task": "M03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-045",
+      "provider_label": "Seedance",
+      "task": "M05",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-046",
+      "provider_label": "Seedance",
+      "task": "M05",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-047",
+      "provider_label": "Kling",
+      "task": "F01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-048",
+      "provider_label": "Kling",
+      "task": "F01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-049",
+      "provider_label": "Flow",
+      "task": "M04",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-050",
+      "provider_label": "Flow",
+      "task": "M04",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-051",
+      "provider_label": "Flow",
+      "task": "F01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-052",
+      "provider_label": "Flow",
+      "task": "F01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-053",
+      "provider_label": "Flow",
+      "task": "O02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-054",
+      "provider_label": "Flow",
+      "task": "O02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-055",
+      "provider_label": "Kling",
+      "task": "F03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-056",
+      "provider_label": "Kling",
+      "task": "F03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-057",
+      "provider_label": "Flow",
+      "task": "F02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-058",
+      "provider_label": "Flow",
+      "task": "F02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-059",
+      "provider_label": "Wan",
+      "task": "O03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-060",
+      "provider_label": "Wan",
+      "task": "O03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-061",
+      "provider_label": "Wan",
+      "task": "M03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-062",
+      "provider_label": "Wan",
+      "task": "M03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-063",
+      "provider_label": "Flow",
+      "task": "O03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-064",
+      "provider_label": "Flow",
+      "task": "O03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-065",
+      "provider_label": "Seedance",
+      "task": "M03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-066",
+      "provider_label": "Seedance",
+      "task": "M03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-067",
+      "provider_label": "Kling",
+      "task": "M05",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-068",
+      "provider_label": "Kling",
+      "task": "M05",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-069",
+      "provider_label": "Kling",
+      "task": "F02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-070",
+      "provider_label": "Kling",
+      "task": "F02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-071",
+      "provider_label": "Seedance",
+      "task": "M04",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-072",
+      "provider_label": "Seedance",
+      "task": "M04",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-073",
+      "provider_label": "Kling",
+      "task": "M01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-074",
+      "provider_label": "Kling",
+      "task": "M01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-075",
+      "provider_label": "Flow",
+      "task": "F02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-076",
+      "provider_label": "Flow",
+      "task": "F02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-077",
+      "provider_label": "Kling",
+      "task": "O03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-078",
+      "provider_label": "Kling",
+      "task": "O03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-079",
+      "provider_label": "Wan",
+      "task": "M05",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-080",
+      "provider_label": "Wan",
+      "task": "M05",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-081",
+      "provider_label": "Flow",
+      "task": "M04",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-082",
+      "provider_label": "Flow",
+      "task": "M04",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-083",
+      "provider_label": "Seedance",
+      "task": "F03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-084",
+      "provider_label": "Seedance",
+      "task": "F03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-085",
+      "provider_label": "Kling",
+      "task": "M05",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-086",
+      "provider_label": "Kling",
+      "task": "M05",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-087",
+      "provider_label": "Wan",
+      "task": "O01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-088",
+      "provider_label": "Wan",
+      "task": "O01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-089",
+      "provider_label": "Wan",
+      "task": "M02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-090",
+      "provider_label": "Wan",
+      "task": "M02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-091",
+      "provider_label": "Flow",
+      "task": "F01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-092",
+      "provider_label": "Flow",
+      "task": "F01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-093",
+      "provider_label": "Seedance",
+      "task": "M01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-094",
+      "provider_label": "Seedance",
+      "task": "M01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-095",
+      "provider_label": "Wan",
+      "task": "M02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-096",
+      "provider_label": "Wan",
+      "task": "M02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-097",
+      "provider_label": "Flow",
+      "task": "M02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-098",
+      "provider_label": "Flow",
+      "task": "M02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-099",
+      "provider_label": "Flow",
+      "task": "F02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-100",
+      "provider_label": "Flow",
+      "task": "F02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-101",
+      "provider_label": "Flow",
+      "task": "F03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-102",
+      "provider_label": "Flow",
+      "task": "F03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-103",
+      "provider_label": "Kling",
+      "task": "M03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-104",
+      "provider_label": "Kling",
+      "task": "M03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-105",
+      "provider_label": "Kling",
+      "task": "O01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-106",
+      "provider_label": "Kling",
+      "task": "O01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-107",
+      "provider_label": "Flow",
+      "task": "O01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-108",
+      "provider_label": "Flow",
+      "task": "O01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-109",
+      "provider_label": "Seedance",
+      "task": "M04",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-110",
+      "provider_label": "Seedance",
+      "task": "M04",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-111",
+      "provider_label": "Flow",
+      "task": "M01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-112",
+      "provider_label": "Flow",
+      "task": "M01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-113",
+      "provider_label": "Kling",
+      "task": "F01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-114",
+      "provider_label": "Kling",
+      "task": "F01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-115",
+      "provider_label": "Flow",
+      "task": "F03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-116",
+      "provider_label": "Flow",
+      "task": "F03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-117",
+      "provider_label": "Kling",
+      "task": "M01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-118",
+      "provider_label": "Kling",
+      "task": "M01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-119",
+      "provider_label": "Kling",
+      "task": "F01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-120",
+      "provider_label": "Kling",
+      "task": "F01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-121",
+      "provider_label": "Wan",
+      "task": "M04",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-122",
+      "provider_label": "Wan",
+      "task": "M04",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-123",
+      "provider_label": "Seedance",
+      "task": "O02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-124",
+      "provider_label": "Seedance",
+      "task": "O02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-125",
+      "provider_label": "Wan",
+      "task": "F02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-126",
+      "provider_label": "Wan",
+      "task": "F02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-127",
+      "provider_label": "Kling",
+      "task": "O03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-128",
+      "provider_label": "Kling",
+      "task": "O03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-129",
+      "provider_label": "Kling",
+      "task": "M01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-130",
+      "provider_label": "Kling",
+      "task": "M01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-131",
+      "provider_label": "Kling",
+      "task": "M04",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-132",
+      "provider_label": "Kling",
+      "task": "M04",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-133",
+      "provider_label": "Flow",
+      "task": "M01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-134",
+      "provider_label": "Flow",
+      "task": "M01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-135",
+      "provider_label": "Kling",
+      "task": "M05",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-136",
+      "provider_label": "Kling",
+      "task": "M05",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-137",
+      "provider_label": "Wan",
+      "task": "M05",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-138",
+      "provider_label": "Wan",
+      "task": "M05",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-139",
+      "provider_label": "Kling",
+      "task": "M02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-140",
+      "provider_label": "Kling",
+      "task": "M02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-141",
+      "provider_label": "Flow",
+      "task": "M02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-142",
+      "provider_label": "Flow",
+      "task": "M02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-143",
+      "provider_label": "Seedance",
+      "task": "M05",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-144",
+      "provider_label": "Seedance",
+      "task": "M05",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-145",
+      "provider_label": "Seedance",
+      "task": "M05",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-146",
+      "provider_label": "Seedance",
+      "task": "M05",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-147",
+      "provider_label": "Wan",
+      "task": "O02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-148",
+      "provider_label": "Wan",
+      "task": "O02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-149",
+      "provider_label": "Wan",
+      "task": "F03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-150",
+      "provider_label": "Wan",
+      "task": "F03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-151",
+      "provider_label": "Flow",
+      "task": "O01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-152",
+      "provider_label": "Flow",
+      "task": "O01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-153",
+      "provider_label": "Wan",
+      "task": "F03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-154",
+      "provider_label": "Wan",
+      "task": "F03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-155",
+      "provider_label": "Wan",
+      "task": "M01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-156",
+      "provider_label": "Wan",
+      "task": "M01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-157",
+      "provider_label": "Wan",
+      "task": "F03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-158",
+      "provider_label": "Wan",
+      "task": "F03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-159",
+      "provider_label": "Flow",
+      "task": "O01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-160",
+      "provider_label": "Flow",
+      "task": "O01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-161",
+      "provider_label": "Seedance",
+      "task": "F02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-162",
+      "provider_label": "Seedance",
+      "task": "F02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-163",
+      "provider_label": "Flow",
+      "task": "M03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-164",
+      "provider_label": "Flow",
+      "task": "M03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-165",
+      "provider_label": "Kling",
+      "task": "O01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-166",
+      "provider_label": "Kling",
+      "task": "O01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-167",
+      "provider_label": "Flow",
+      "task": "M01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-168",
+      "provider_label": "Flow",
+      "task": "M01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-169",
+      "provider_label": "Flow",
+      "task": "M05",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-170",
+      "provider_label": "Flow",
+      "task": "M05",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-171",
+      "provider_label": "Seedance",
+      "task": "M02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-172",
+      "provider_label": "Seedance",
+      "task": "M02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-173",
+      "provider_label": "Wan",
+      "task": "M05",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-174",
+      "provider_label": "Wan",
+      "task": "M05",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-175",
+      "provider_label": "Seedance",
+      "task": "F01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-176",
+      "provider_label": "Seedance",
+      "task": "F01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-177",
+      "provider_label": "Kling",
+      "task": "F03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-178",
+      "provider_label": "Kling",
+      "task": "F03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-179",
+      "provider_label": "Kling",
+      "task": "F02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-180",
+      "provider_label": "Kling",
+      "task": "F02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-181",
+      "provider_label": "Seedance",
+      "task": "M03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-182",
+      "provider_label": "Seedance",
+      "task": "M03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-183",
+      "provider_label": "Seedance",
+      "task": "O01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-184",
+      "provider_label": "Seedance",
+      "task": "O01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-185",
+      "provider_label": "Seedance",
+      "task": "M03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-186",
+      "provider_label": "Seedance",
+      "task": "M03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-187",
+      "provider_label": "Flow",
+      "task": "O03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-188",
+      "provider_label": "Flow",
+      "task": "O03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-189",
+      "provider_label": "Wan",
+      "task": "M04",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-190",
+      "provider_label": "Wan",
+      "task": "M04",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-191",
+      "provider_label": "Seedance",
+      "task": "M02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-192",
+      "provider_label": "Seedance",
+      "task": "M02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-193",
+      "provider_label": "Wan",
+      "task": "F02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-194",
+      "provider_label": "Wan",
+      "task": "F02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-195",
+      "provider_label": "Seedance",
+      "task": "F01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-196",
+      "provider_label": "Seedance",
+      "task": "F01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-197",
+      "provider_label": "Wan",
+      "task": "O02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-198",
+      "provider_label": "Wan",
+      "task": "O02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-199",
+      "provider_label": "Wan",
+      "task": "M03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-200",
+      "provider_label": "Wan",
+      "task": "M03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-201",
+      "provider_label": "Wan",
+      "task": "M04",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-202",
+      "provider_label": "Wan",
+      "task": "M04",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-203",
+      "provider_label": "Kling",
+      "task": "O01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-204",
+      "provider_label": "Kling",
+      "task": "O01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-205",
+      "provider_label": "Seedance",
+      "task": "F01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-206",
+      "provider_label": "Seedance",
+      "task": "F01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-207",
+      "provider_label": "Seedance",
+      "task": "O03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-208",
+      "provider_label": "Seedance",
+      "task": "O03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-209",
+      "provider_label": "Seedance",
+      "task": "M04",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-210",
+      "provider_label": "Seedance",
+      "task": "M04",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-211",
+      "provider_label": "Flow",
+      "task": "O02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-212",
+      "provider_label": "Flow",
+      "task": "O02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-213",
+      "provider_label": "Seedance",
+      "task": "F03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    },
+    {
+      "planned_id": "PLAN-214",
+      "provider_label": "Seedance",
+      "task": "F03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-215",
+      "provider_label": "Seedance",
+      "task": "O02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-216",
+      "provider_label": "Seedance",
+      "task": "O02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-217",
+      "provider_label": "Seedance",
+      "task": "O03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-218",
+      "provider_label": "Seedance",
+      "task": "O03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-219",
+      "provider_label": "Wan",
+      "task": "M01",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-220",
+      "provider_label": "Wan",
+      "task": "M01",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-221",
+      "provider_label": "Kling",
+      "task": "M02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-222",
+      "provider_label": "Kling",
+      "task": "M02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-223",
+      "provider_label": "Flow",
+      "task": "O02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-224",
+      "provider_label": "Flow",
+      "task": "O02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-225",
+      "provider_label": "Kling",
+      "task": "O02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-226",
+      "provider_label": "Kling",
+      "task": "O02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-227",
+      "provider_label": "Wan",
+      "task": "O03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-228",
+      "provider_label": "Wan",
+      "task": "O03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-229",
+      "provider_label": "Seedance",
+      "task": "O03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O03-detailed",
+      "prompt_sha256": "224822b7365b29011f209f56b4e92f0e6afe82ce58b9fd32a533cb3332e20d5d"
+    },
+    {
+      "planned_id": "PLAN-230",
+      "provider_label": "Seedance",
+      "task": "O03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O03-plain",
+      "prompt_sha256": "090fda1ebaa23a6adbeffa74598a6cfc93a87b952713e7d38b2c64ff0b0947a2"
+    },
+    {
+      "planned_id": "PLAN-231",
+      "provider_label": "Flow",
+      "task": "M03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-232",
+      "provider_label": "Flow",
+      "task": "M03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-233",
+      "provider_label": "Kling",
+      "task": "O02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-234",
+      "provider_label": "Kling",
+      "task": "O02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-235",
+      "provider_label": "Seedance",
+      "task": "M02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-236",
+      "provider_label": "Seedance",
+      "task": "M02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-237",
+      "provider_label": "Kling",
+      "task": "M02",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M02-plain",
+      "prompt_sha256": "b7033c3223464bcd1f46d047aa14418adb9264323a883ca1b2136d7bcedda443"
+    },
+    {
+      "planned_id": "PLAN-238",
+      "provider_label": "Kling",
+      "task": "M02",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M02-detailed",
+      "prompt_sha256": "fd54b14f109ebf061403208aec770bb4c0fe8354ca02d683ce86e81de3015e9d"
+    },
+    {
+      "planned_id": "PLAN-239",
+      "provider_label": "Seedance",
+      "task": "F02",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "F02-plain",
+      "prompt_sha256": "3fbd56896e377c2233e277f62924b02e28a89edcda9020fb6b298279cc478890"
+    },
+    {
+      "planned_id": "PLAN-240",
+      "provider_label": "Seedance",
+      "task": "F02",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "F02-detailed",
+      "prompt_sha256": "5d8c384237a619a10f0e5ce0f42f072caadf7d887b1d2b5b32c60bcc8af752ef"
+    },
+    {
+      "planned_id": "PLAN-241",
+      "provider_label": "Wan",
+      "task": "O01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-242",
+      "provider_label": "Wan",
+      "task": "O01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-243",
+      "provider_label": "Seedance",
+      "task": "M01",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-244",
+      "provider_label": "Seedance",
+      "task": "M01",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-245",
+      "provider_label": "Wan",
+      "task": "F01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "F01-plain",
+      "prompt_sha256": "86f99961e8457b76674289acb915c4e674aabfd0403f4b412e65284829c9c49c"
+    },
+    {
+      "planned_id": "PLAN-246",
+      "provider_label": "Wan",
+      "task": "F01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "F01-detailed",
+      "prompt_sha256": "61b2991182b7a2f64d7f7fbcf198ea5f92af8d2e1c6260e9d4f0a5d20928ae65"
+    },
+    {
+      "planned_id": "PLAN-247",
+      "provider_label": "Kling",
+      "task": "M04",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-248",
+      "provider_label": "Kling",
+      "task": "M04",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-249",
+      "provider_label": "Flow",
+      "task": "M05",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M05-plain",
+      "prompt_sha256": "2646a5cd194c0831110631d6d08b1774f0c8014b3600ab69b4e2503b7d68ff0f"
+    },
+    {
+      "planned_id": "PLAN-250",
+      "provider_label": "Flow",
+      "task": "M05",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M05-detailed",
+      "prompt_sha256": "f4809e0117d2e4cae8bd34dbf8520bedff25c660bc6df314a7ad117db0db86b5"
+    },
+    {
+      "planned_id": "PLAN-251",
+      "provider_label": "Kling",
+      "task": "M03",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-252",
+      "provider_label": "Kling",
+      "task": "M03",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-253",
+      "provider_label": "Seedance",
+      "task": "O02",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "O02-detailed",
+      "prompt_sha256": "da6f3f46b31cfb9cd480f00b3e01ca7af369c5feaa70e13b3a58a2ae1cc5e23f"
+    },
+    {
+      "planned_id": "PLAN-254",
+      "provider_label": "Seedance",
+      "task": "O02",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "O02-plain",
+      "prompt_sha256": "fe55d2036eb1a895869255f06c9bd0e37107a16955ee9676e4db7b9418e93151"
+    },
+    {
+      "planned_id": "PLAN-255",
+      "provider_label": "Kling",
+      "task": "M04",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M04-plain",
+      "prompt_sha256": "2a185a0146860b18215c488bb8059234cdd7b4547cb0a9eed199dc290d0618b6"
+    },
+    {
+      "planned_id": "PLAN-256",
+      "provider_label": "Kling",
+      "task": "M04",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M04-detailed",
+      "prompt_sha256": "90057a7b534fba93aedc45e6d9c9bef5fd4635f2b31eaf6d4c0a6cdf27b798b1"
+    },
+    {
+      "planned_id": "PLAN-257",
+      "provider_label": "Wan",
+      "task": "M01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "M01-plain",
+      "prompt_sha256": "f53b64a537f53f5542b3f2f2daa1a53d5985015a74035140c1f7afb851ce3d6e"
+    },
+    {
+      "planned_id": "PLAN-258",
+      "provider_label": "Wan",
+      "task": "M01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "M01-detailed",
+      "prompt_sha256": "69246fa3cf379e30c0979c08a7ac34a3839396ae913ae9eab5f67956ac5cce3d"
+    },
+    {
+      "planned_id": "PLAN-259",
+      "provider_label": "Kling",
+      "task": "M03",
+      "replicate": 3,
+      "arm": "detailed",
+      "prompt_id": "M03-detailed",
+      "prompt_sha256": "c252d334d24b950dc645c9f68a51c70c5247420434481c7a0d55f2918188bdc4"
+    },
+    {
+      "planned_id": "PLAN-260",
+      "provider_label": "Kling",
+      "task": "M03",
+      "replicate": 3,
+      "arm": "plain",
+      "prompt_id": "M03-plain",
+      "prompt_sha256": "db51f5fe83ae2d272edd9303041e801fa2543448d57e277b9e10bf4d795bd03e"
+    },
+    {
+      "planned_id": "PLAN-261",
+      "provider_label": "Seedance",
+      "task": "O01",
+      "replicate": 1,
+      "arm": "plain",
+      "prompt_id": "O01-plain",
+      "prompt_sha256": "1fb306ab6996fdc4a16346b475328b365b4dcb2ed2e6ba0fc3ddfaf0c6404bd8"
+    },
+    {
+      "planned_id": "PLAN-262",
+      "provider_label": "Seedance",
+      "task": "O01",
+      "replicate": 1,
+      "arm": "detailed",
+      "prompt_id": "O01-detailed",
+      "prompt_sha256": "9dba311765eb4fc81c152484a588a6ef18d16d6a5bc6beb226e3b7555926cc41"
+    },
+    {
+      "planned_id": "PLAN-263",
+      "provider_label": "Seedance",
+      "task": "F03",
+      "replicate": 2,
+      "arm": "detailed",
+      "prompt_id": "F03-detailed",
+      "prompt_sha256": "8d82d78a30ad8e8fcd4cec5097d942e84e37dcfad65141e8e1df84f95397b79b"
+    },
+    {
+      "planned_id": "PLAN-264",
+      "provider_label": "Seedance",
+      "task": "F03",
+      "replicate": 2,
+      "arm": "plain",
+      "prompt_id": "F03-plain",
+      "prompt_sha256": "ab9b93215319b611d440591e9ba5b431f6a20b3b1e91ea0a69ca931f63a5b006"
+    }
+  ]
+}

@@ -18,7 +18,7 @@ for path in root.glob("*.md"):
     for link in re.findall(r"\]\(([^)]+\.md)\)",path.read_text(encoding="utf-8-sig")):
         if "://" not in link and link!="35_execution_log.md":
             assert (path.parent/link).is_file(),str(path)+" -> "+link
-log="# Execution and validation log\n\nLocal software verification, using Python "+sys.version.split()[0]+". No generated clip, measurement or human rating was evaluated.\n\nVerified ten evidence rows, eleven task rows, local Markdown links and unique backlog IDs. The following outputs are from actual commands run in the research directory.\n"
+log="# Execution and validation log\n\nLocal software verification, using Python "+sys.version.split()[0]+". These software checks cover the repository. See [archive screening](36_results_and_validation.md) for the separate visual review.\n\nVerified ten evidence rows, eleven task rows, local Markdown links and unique backlog IDs. The following outputs are from actual commands run in the research directory.\n"
 for cmd,output in [("python -B -m unittest discover -s tools -p test_*.py -v",test),("python tools/study.py counts data/attempts.csv",counts),("python tools/study.py inventory .",media)]:
     log+="\n```text\n"+cmd+"\n"+output+"\n```\n"
 (root/"35_execution_log.md").write_text(log,encoding="utf-8")
