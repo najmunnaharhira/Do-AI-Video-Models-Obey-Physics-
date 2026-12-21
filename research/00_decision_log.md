@@ -12,3 +12,5 @@ D004 — 10 December 2026. The author authorized public scholarly discovery, sup
 D006 — 20 December 2026. Screened 62 archived exports. Retain five practice examples and count the repeated coffee sequence once for training. Zero exports entered the controlled analysis. See [validation](36_results_and_validation.md).
 
 D007 — Archive screening preceded protocol freeze. All 62 exports stay outside the prospective study. The provisional 24-slot calibration plan uses M01, F01 and O01, with a separate seed from the main design. See [pilot report](R05_pilot_report.md).
+
+D008 — 21 December 2026. The owner requested continuation without videos and authorized the GitHub update. Keep the original pilot schedule as a design snapshot. Its initial status cannot establish current issuance. No new footage, observations or independent reviews enter this checkpoint. See the [revision record](R13_revision_matrix.md).

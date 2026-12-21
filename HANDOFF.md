@@ -1,24 +1,27 @@
 # Research checkpoint and handoff
 
+**21 December 2026 · Documentation update.** Per owner instruction, no video inspection or generation in this checkpoint. Run `python -B research/tools/document_check.py` from the repository root to verify public records. The [run log](research/R07_build_log.md) lists commands, tests, section counts and checksums. The [review](research/R12_peer_review_report.md) and [responses](research/R13_revision_matrix.md) are internal simulations. The [draft package](research/R14_submission_package.md) has not been submitted.
+
 The archive review answers a feasibility question. All 62 exports lacked at least one requirement for the planned comparison. The experiment still needs traceable model requests, independent ratings and measurements. The [research index](research/README.md) links the source materials.
 
 ## Current outputs
 
 - [Provider access and permissions](research/R04_licences.md) records the public evidence, unresolved account details and data handling decisions.
-- [Pilot design and calibration](research/R05_pilot_report.md) explains the synthetic checks and precision limits. The [24-slot pilot](research/data/pilot_order.json) uses the same prompt text as the proposed main study. No slots have been issued.
+- [Pilot design and calibration](research/R05_pilot_report.md) covers the synthetic checks. The owner reported uploads. [Intake](research/R05_deviation_log.md) remains unresolved. Issuance and clip outcomes are unknown. The [precision scenarios](research/R05_power_or_precision.md) use planned counts only.
 - [Reproduction record](research/R06_run_manifest.json) contains the execution time, input hashes, base revision, script identity and outputs. [Claim ledger and review](research/R07_claim_ledger.md) maps the current manuscript to its evidence.
 
 ## Reproduce from the repository root
 
-Use Python 3.11. The first two commands use the standard library. The third requires PyAV 18.1.1 and Pillow 13.0.0, with private source files named ARCH-055.mp4 and corresponding comparison IDs.
+Use Python 3.11. The first three commands use the standard library. The last requires PyAV 18.1.1 and Pillow 13.0.0, with private source files named ARCH-055.mp4 and corresponding comparison IDs.
 
 ```powershell
 python -B -m unittest discover -s research/tools -p "test_*.py" -v
 python research/tools/checkpoint.py
+python -B research/tools/precision.py
 python research/tools/compare_pours.py "PRIVATE_FOLDER"
 ```
 
-Use the checkpoint command with `--media "PRIVATE_FOLDER"` to recheck every locally available archive copy against Drive SHA-256. Without that argument, the hash list is empty. The optional `--record` flag regenerates the draft pilot order and current run manifest. Preserve any approved order before regeneration. The base revision records HEAD at execution. The input hashes identify the working files, including the new script.
+The first two commands and precision calculation need no media. The comparison script requires private footage and is outside this checkpoint. The optional `checkpoint.py --record` flag regenerates the draft pilot order and archive run manifest. Preserve the historical order and run record.
 
 ## Next decision
 

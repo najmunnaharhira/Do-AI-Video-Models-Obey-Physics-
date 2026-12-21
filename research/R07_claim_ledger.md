@@ -9,6 +9,8 @@ R07–R12 · preliminary review of the archive manuscript. This is an internal a
 | C013 · repeated pour | ARCH-053–057, [time windows](36_results_and_validation.md) and tools/compare_pours.py | Visual similarity across five exports. Four available files reproduced the reported differences against 055, including its zero self-comparison. Editing history remains unknown. |
 | C014 · thin measurement coverage | ARCH-028 wet surface, ARCH-026 vehicle occlusion, ARCH-055 opaque cup | Post hoc training examples. Limit statements to visible events. |
 | C015 · synthetic checks | [Control table](R05_pilot_report.md) and tools/checkpoint.py | Arithmetic verification. No claim of human reliability or generator performance. |
+| C016 · teaching, observability and prompt precedents | P010 publisher summary, P006 Fig. 1, P004 §4.2 in the [literature audit](R10_literature_audit.md) | Grounds related work only. The introductory and discussion examples are proposed uses. |
+| C017 · eleven proposed scenes and two prompts each | [Task bank](21_data_or_stimulus_spec.md), [verification](R07_build_log.md) | Design counts alone. The abstract uses C011–C013, with approximately 33 minutes calculated as 1,994.972 / 60 rounded to whole minutes in Results. |
 
 ## Review issues
 

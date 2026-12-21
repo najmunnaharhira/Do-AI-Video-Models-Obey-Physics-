@@ -1,10 +1,20 @@
 # Do AI Video Models Obey Physics?
 
+**21 December 2026 · Documentation checkpoint.** The pilot videos were excluded from this update at the project owner's request. Issuance remains unknown. The results below refer only to historical archive screening. See the [updated manuscript](37_manuscript.md) and [classroom exercise with answer key](teaching_activity.md).
+
+| Prompt pack phase | Current artifacts and decision |
+|---|---|
+| R01–R04 | [Venue and prior-work check](R10_literature_audit.md), [backlog](R03_tasks.json), [permissions](R04_licences.md). Planning conditional on resources and rights. |
+| R05 | [Precision scenarios](R05_power_or_precision.md), [deviation log](R05_deviation_log.md), [freeze checklist](R05_freeze_checklist.md). Protocol freeze blocked. |
+| R06–R07 | [Reproduction instructions](R06_reproducibility.md), [verified run and draft checksums](R07_build_log.md), [claims](R07_claim_ledger.md). Documentation checks passed. |
+| R08–R12 | [Simulated review, reporting checklist and methods audit](R12_peer_review_report.md). Major revision recommended. |
+| R13–R14 | [Revision responses](R13_revision_matrix.md) and [submission preparation](R14_submission_package.md). Independent review and submission blocked. |
+
 **[Start the 24-video pilot](pilot_generation.md)** · Platform instructions, exact prompts in randomized order and filenames. [Downloadable copy-button version](pilot_prompts.html)
 
 **20 December 2026.** All 62 archived exports were visually screened. Five representative clips can help train raters. Zero qualified for the controlled model comparison. See the [time-coded shortlist](36_results_and_validation.md) and [all 62 screening decisions](R04_screening.md).
 
-The [archive manuscript excerpt](37_manuscript.md) documents the feasibility finding. The [22 draft prompts](22_generation_prompts.md) and [randomized schedule](data/proposed_order.json) are ready for pilot planning. The proposed schedule includes 264 main requests, with no requests issued from it.
+The [22 draft prompts](22_generation_prompts.md) and [randomized schedule](data/proposed_order.json) describe 264 proposed main requests. The separate pilot has 24 planned slots.
 
 See the [current handoff](../HANDOFF.md), [provider register](R04_licences.md), [numerical checks and pilot](R05_pilot_report.md) and [manuscript audit](R07_claim_ledger.md).
 

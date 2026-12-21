@@ -1,10 +1,18 @@
 # Can an existing video archive support a controlled physics comparison?
 
-Working manuscript excerpt · 20 December 2026 · archive feasibility only
+Internal feasibility manuscript · revision 0.3 · 21 December 2026
 
-## Introduction and related work
+## Abstract
 
-An instructional example can make a physical inconsistency visible in a single clip. Estimating how often a generator provides usable demonstrations also requires the request history. Gregorcic compares recorded and generated falls in a classroom activity (P010, Fig. 3). Gao and colleagues separate observability from the physical measurement (P006, Fig. 1). We examined whether an existing archive supported such measurements and a comparison between plain and law-cued prompts. The [evidence matrix](04_evidence_matrix_batch_1.md) gives the source versions and locators.
+Can previously edited video files establish how reliably a video generator produces a usable physics demonstration? We screened 62 archived exports for a recognizable event, measurable evidence and traceable request conditions. None met all requirements for the planned comparison. In one repeated sequence, an opaque cup obscured liquid accumulation even though a stream was visible. The archive illustrates how to identify missing observations. It cannot establish how often a model violates a physical law or whether adding a physics instruction helps.
+
+## Introduction
+
+A teacher can use a single clip to illustrate an error. Choosing between generators requires a different unit of evidence. The question is how many original requests produced a demonstration whose physical behavior could be checked. We asked whether an existing archive could answer that question.
+
+## Related work
+
+Gregorcic compares recorded and generated falls in a classroom activity (P010). Gao and colleagues separate task observability from physical measurement in a benchmark that supplies an initial image (P006, Fig. 1). Guo and colleagues already tested explicit physical hints (P004, §4.2). The proposed text-only experiment would replicate the hint comparison with a specific set of teaching scenes and report usable demonstrations per issued request.
 
 ## Methods
 
@@ -14,9 +22,15 @@ We assessed an archive of 62 MP4 exports for a proposed study of physics in gene
 
 The ten folders contained 62 distinct file hashes and approximately 33 minutes of playback. The screen identified zero exports eligible for the planned paired comparison. Five edits contained a visually similar coffee-pouring shot. Although the stream was visible, the opaque receiving cup hid the change in liquid level. A rain sequence showed surface water against an illuminated sign, and a vehicle passed behind another sign. These sequences support exercises in identifying unobservable endpoints and temporary occlusion. The number of independent generations could not be determined from the exports.
 
-## Interpretation
+## Discussion
 
 Selection of a finished advertisement can obscure both the original request and the editing history. An archive of this type can help refine an annotation manual. Estimating the frequency of physically consistent responses requires a sample with traceable request conditions. Temporal subsampling can miss brief events, and this preliminary screen awaits independent human verification. The archive analysis supports conclusions about study feasibility only. Model comparisons and prompt effects remain open.
+
+An instructor can ask which observation would distinguish a steady inflow from an apparent stream that never accumulates. A visible change in the receiving vessel would address that question. A different camera angle could therefore change whether the outcome can be measured. The [teaching exercise](teaching_activity.md) develops the distinction with constructed examples.
+
+## Controlled study status
+
+**NOT RUN in this analysis.** The pilot and main schedules are planning records. No pilot measurements, model comparisons, agreement estimates or prompt effects enter these results.
 
 ## Limitations and declarations
 
@@ -25,3 +39,9 @@ These exports form a convenience sample. The mixed sampling intervals and shared
 ## Evidence and disclosure
 
 The [screening ledger](R04_screening.md) and [methods and validation report](36_results_and_validation.md) document the observed material. The [review](06_thematic_review.md) supplies the literature context. AI assistance covered source organization, frame screening, analysis code and drafting. Authors must verify the findings and disclosure against their chosen venue.
+
+## References
+
+- P010. Bor Gregorcic (2025). [Do AI-generated videos obey physics laws?](https://doi.org/10.1088/1361-6552/adfc1c) *Physics Education*, 60, 065001.
+- P006. Mingju Gao et al. (2026). [World Models’ Last Exam in Physics](https://arxiv.org/abs/2610.08791). arXiv:2610.08791, version 1.
+- P004. Xuyang Guo et al. (2025). [T2VPhysBench: A First-Principles Benchmark for Physical Consistency in Text-to-Video Generation](https://arxiv.org/abs/2505.00337). arXiv:2505.00337, version 1.
