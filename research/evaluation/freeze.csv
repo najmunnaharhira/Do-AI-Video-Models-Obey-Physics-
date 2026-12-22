@@ -1,0 +1,12 @@
+task,error_unit,tolerance,min_visible_interval,uncertainty_rule,minimum_incidence_deg,smallest_effect,control_evidence,pilot_ids,repeatability,negative_check,software,prompt_hashes,owner,decision_time,status
+M01,ratio,,,,,,,,,,,,,,pending
+M02,ratio,,,,,,,,,,,,,,pending
+M03,fraction,,,,,,,,,,,,,,pending
+M04,,,,,,,,,,,,,,,pending
+M05,ratio,,,,,,,,,,,,,,pending
+F01,,,,,,,,,,,,,,,pending
+F02,,,,,,,,,,,,,,,pending
+F03,,,,,,,,,,,,,,,pending
+O01,deg,,,,,,,,,,,,,,pending
+O02,,,,,,,,,,,,,,,pending
+O03,,,,,,,,,,,,,,,pending

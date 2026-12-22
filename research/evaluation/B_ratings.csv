@@ -1,0 +1,5 @@
+attempt_id,blind_clip_id,rater_code,dimension,score,applicability,timestamp_or_frame,notes
+,,B,persistence,,,,
+,,B,shape/size,,,,
+,,B,motion,,,,
+,,B,conservation,,,,
