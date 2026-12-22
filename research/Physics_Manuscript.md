@@ -1,12 +1,12 @@
 # Do AI video models obey physics? Testing whether explicit physical cues improve the yield of usable demonstrations
 
-*Research manuscript · Protocol and measurement validation · Draft 1*
+*Working research protocol · Reference and design review · Draft 2 · 22 December 2026*
 
 ## 1. Introduction
 
 A stream of water enters a cup. The stream is visible for several seconds, yet the viewer cannot tell whether the cup is filling. In a screening of previously edited videos for this study, an opaque cup created precisely this problem. A viewer could recognize the action and still lack the observation needed to test it. For a teacher seeking a demonstration of accumulation, the distinction matters. A failed request, a hidden waterline and a visible waterline that stays fixed during inflow each leave the teacher without the requested demonstration, but only the last provides potential evidence of a physical contradiction.
 
-Text-to-video generation places several demands on a single request. The generator must depict the intended objects, keep the event in view and preserve the relevant relationship as the scene unfolds. A falling ball, for example, must remain identifiable from release to the end of the measured interval. Its apparent displacement must also be interpretable in a stable plane. Only then can the viewer test how distance varies with elapsed time. Research on physical commonsense and measured trajectories has documented the importance of separating scene fidelity, physical plausibility and measurement quality (Bansal et al., 2024; Chen et al., 2026; Wang, 2026).
+Text-to-video generation places several demands on a single request. The generator must depict the intended objects, keep the event in view and preserve the relevant relationship as the scene unfolds. A falling ball, for example, must remain identifiable from release to the end of the measured interval. Its apparent displacement must also be interpretable in a stable plane. Only then can the viewer test how distance varies with elapsed time. Research on physical commonsense and measured trajectories has documented the importance of separating scene fidelity, physical plausibility and measurement quality (Bansal et al., 2025; Chen et al., 2026; Wang, 2026).
 
 One practical intervention is to add a sentence describing the expected physical relationship. A prompt for a falling ball might specify that downward displacement grows with the square of elapsed time. This sentence could change the motion, the framing or both. If the generator produces more measurable falls but a smaller proportion of those falls satisfy the criterion, a comparison limited to measurable clips can give a misleading account of the user's experience. Conversely, a model could appear more accurate simply because fewer difficult cases remain visible.
 
@@ -16,9 +16,11 @@ We therefore ask how often an issued request yields a clip that permits a specif
 
 ### 2.1 Physical plausibility and prompt fidelity
 
-VideoPhy distinguishes whether a generated clip depicts its caption from whether the interaction appears physically plausible. Its 688 screened captions span three classes of material interaction (Bansal et al., 2024). PhyGenBench extends the range of physical phenomena to 160 prompts covering 27 laws and combines visual and language judgments through PhyGenEval (Meng et al., 2025). These approaches motivate two separate questions for an instructional scene. Did the requested event occur, and what can a viewer establish about its behavior? A high plausibility rating alone supplies no estimate of a period, trajectory or angle.
+VideoPhy distinguishes whether a generated clip depicts its caption from whether the interaction appears physically plausible. Its 688 screened captions span three classes of material interaction (Bansal et al., 2025). PhyGenBench extends the range of physical phenomena to 160 prompts covering 27 laws and combines visual and language judgments through PhyGenEval (Meng et al., 2025). These approaches motivate two separate questions for an instructional scene. Did the requested event occur, and what can a viewer establish about its behavior? A high plausibility rating alone supplies no estimate of a period, trajectory or angle.
 
-The evidence available to answer these questions also depends on the model input. Physics-IQ uses recordings of 66 scenarios with multiple views and repeated takes. Its continuation tasks provide an image or video prefix that constrains the initial scene (Motamed et al., 2025). Gao et al. (2026, Fig. 1 and §3) combine observability checks with task-specific measurements in an image-and-text setting. In a text-only request, the generator also chooses the initial geometry. This makes the visibility of a reference scale, water surface or mirror edge an outcome worth reporting.
+The evidence available to answer these questions also depends on the model input. Physics-IQ uses recordings of 66 scenarios with multiple views and repeated takes. Its continuation tasks provide an image or video prefix that constrains the initial scene (Motamed et al., 2026). Gao et al. (2026, Fig. 1 and §3) combine observability checks with task-specific measurements in an image-and-text setting. In a text-only request, the generator also chooses the initial geometry. This makes the visibility of a reference scale, water surface or mirror edge an outcome worth reporting.
+
+Rädsch et al. (2026) audited Physics-IQ and revised prompts, reference material and the weighting of observations. The authors reported changes in the ranking of six image-to-video systems. Because the audit changed several elements together, it does not identify the effect of a single prompt sentence. It does show why comparisons should preserve prompt versions, document exclusions and report the sensitivity of conclusions to weighting.
 
 ### 2.2 Physical hints and apparent motion
 
@@ -34,7 +36,7 @@ In physics education, Gregorcic (2025) illustrates how recorded and generated fa
 
 ## 3. Research gap
 
-Prior work has already examined explicit hints, observability, quantitative motion tests and instrument validation. The targeted studies reviewed here leave a narrower question open. For the same set of text-only teaching scenes, how does adding one physical sentence change the probability of obtaining a usable demonstration per issued request, and at which stage does that probability change?
+Prior work has already examined explicit hints, observability, quantitative motion tests and instrument validation. We frame the contribution as a bounded replication and extension of cue comparisons. The targeted review cannot establish priority across all benchmarks. Our estimand combines the issued-request denominator, fixed text-only scenes and separate reporting of the stages at which evidence is lost. For the same set of text-only teaching scenes, how does adding one physical sentence change the probability of obtaining a usable demonstration per issued request, and at which stage does that probability change?
 
 Consider two hypothetical sets of ten requests. One produces four measurable clips, all four of which meet the criterion. The other produces eight measurable clips, six of which meet it. Conditional compliance falls from 100% to 75%, while usable yield rises from 40% to 60%. The two quantities answer different questions. Without the request ledger, even the direction of the practical comparison can be lost.
 
@@ -44,7 +46,7 @@ We address this gap through three research questions.
 2. **RQ2 — Sources of variation.** How do delivery, assessability and conditional compliance vary between prompt arms, across tasks and across the three domains?
 3. **RQ3 — Judgment and measurement.** How closely do independent raters agree, and when do their ordinal judgments diverge from the task-specific evidence on jointly assessable clips?
 
-We make no directional prediction of a universal cue benefit. The comparison estimates the effect of the complete added sentence, including its length and wording. It cannot isolate the effect of physical information from every other linguistic change.
+Each scene represents one specified task. Repeated requests estimate variation in generation for that scene. They do not sample the wider population of possible demonstrations. We make no directional prediction of a universal cue benefit. The comparison estimates the effect of the complete added sentence, including its length and wording. It cannot isolate the effect of physical information from every other linguistic change.
 
 ## 4. Methodology
 
@@ -56,7 +58,7 @@ The archive comprised 62 MP4 exports from ten folders. An AI-assisted review use
 
 ### 4.2 Prospective requests and randomization
 
-The experimental unit will be one issued text-to-video request. Each model version will receive both prompts for each scene. The plain prompt specifies the objects, event, viewing geometry and continuous normal-speed recording. The detailed prompt appends one sentence describing the relevant physical relationship. Within each pair, we will hold generation mode, duration, aspect ratio, nominal resolution and available enhancement settings constant. We will retain submitted and provider-rewritten text and record unavailable settings.
+The experimental unit will be one issued text-to-video request. Each model version will receive both prompts for each scene. The plain prompt specifies the objects, event, viewing geometry and continuous normal-speed recording. The detailed prompt appends one sentence describing the relevant physical relationship. Within each pair, we will hold generation mode, duration, aspect ratio, nominal resolution and available enhancement settings constant. We will retain the submitted text and any observable provider rewrite, recording unavailable settings as unknown. A rewrite can remove a cue or add one to the plain arm. The primary analysis will preserve the assigned arm. A separate audit will flag visible changes to the physical instruction.
 
 We will assign permanent attempt identifiers before generation and randomize prompt order within model-version × task × repetition blocks using a recorded randomization seed. Each arm requires a separate request. Where the provider exposes generator seeds, we will record whether paired requests share a seed. Otherwise, pairing refers only to the design block. We will request one output per attempt and retain failures, refusals and visually poor outputs. Any replacement will receive a new identifier outside the primary cohort.
 
@@ -100,13 +102,13 @@ The scope of validation differs by task. The pendulum control used a 15° releas
 
 ### 4.5 Pilot calibration and independent scoring
 
-The initial pilot will cover free fall, pouring and mirror reflection in both arms. Additional calibration examples will be needed for the remaining tasks. A custodian will assign opaque identifiers and randomize presentation order separately for each rater. We will conceal model and arm labels where feasible and record recognizable branding or prior exposure. Each rater will review the complete clip at native speed, then inspect the event frame by frame. Both will submit time-coded evidence independently before any reconciliation.
+The initial calibration subset will cover free fall, pouring and mirror reflection in both arms. Additional calibration examples will be needed for the remaining tasks. A custodian will assign opaque identifiers and randomize presentation order separately for each rater. We will conceal model and arm labels where feasible and record recognizable branding or prior exposure. Each rater will review the complete clip at native speed, then inspect the event frame by frame. Both will submit time-coded evidence independently before any reconciliation.
 
 For each applicable dimension of object persistence, shape and size, motion and conservation, raters will assign one of five ordinal scores. A score of 1 denotes a sustained contradiction, 2 repeated clear errors, 3 a single clear local error, 4 an ambiguous or minor irregularity and 5 no visible violation during the assessable interval. Unobservable and inapplicable judgments will remain distinct and unscored. We will retain the four ratings separately. A documented joint review or third reviewer will resolve disputes where possible while preserving both original records.
 
 For each numerical task we will examine repeated human measurements, paired absolute discrepancies and known compliant and violating controls. The proposed decision aid defines a lower bound as the largest compliant residual plus the largest paired pilot discrepancy. It defines an exclusive upper bound as the smaller of the minimum violating residual and the smallest scientifically meaningful error, less the same discrepancy. A nonempty interval permits review of a candidate midpoint. The rule is sensitive to outliers and the number of controls. It supplies no statistical confidence bound. Where evidence is insufficient or the bounds overlap, we will revise the measurement procedure or retain a qualitative description.
 
-Before main collection, the study team will document tolerances, minimum visible intervals, the O03 incidence gate, handling of uncertainty, software versions and final prompt hashes. Numerical errors at or below the approved tolerance will meet the criterion when the measurement is resolved. We will exclude calibration clips from the confirmatory sample. No pilot threshold or human agreement estimate is asserted here.
+Before main collection, the study team will document tolerances, minimum visible intervals, the O03 incidence gate, handling of uncertainty, software versions and final prompt hashes. Numerical errors at or below the approved tolerance will meet the criterion when the measurement is resolved. We will exclude calibration clips and their known derivatives from the confirmatory sample. Exact-file hashing and review of candidate near-duplicates will document repeated material. Identical outputs returned by genuinely separate issued requests will remain in the request ledger, with their dependence flagged. No pilot threshold or human agreement estimate is asserted here.
 
 ### 4.6 Outcomes and statistical analysis
 
@@ -114,13 +116,13 @@ For each model version, task and prompt arm, let $N$ be issued requests, $D$ del
 
 $$\frac{P}{N} = \frac{D}{N}\times\frac{A}{D}\times\frac{P}{A}.$$
 
-We will report all four counts. Failed issued requests and delivered but unassessable clips contribute zero usable outputs. Neither counts as an observed physical violation. Planned but unissued requests remain outside $N$. If $U$ issued outcomes remain unresolved, we will report bounds from $P/N$ to $(P+U)/N$. Undefined conditional proportions will remain missing. Because the prompt can change assessability, comparisons conditional on assessability describe selected subsets.
+We will report all four counts. Issuance itself can be selective if credits expire within a pair. We will tabulate unissued assignments by arm and reason and show a sensitivity analysis restricted to fully issued blocks. Neither restriction guarantees unbiased assignment effects when missingness depends on the prompt. Failed issued requests and delivered but unassessable clips contribute zero usable outputs. Neither counts as an observed physical violation. Planned but unissued requests remain outside $N$. If $U$ issued outcomes remain unresolved, we will report bounds from $P/N$ to $(P+U)/N$. Undefined conditional proportions will remain missing. Because the prompt can change assessability, comparisons conditional on assessability describe selected subsets.
 
 For RQ1, we will subtract plain-arm yield from detailed-arm yield within each task and model version. We will average task differences equally within each domain, then average the three domain means equally. This gives mechanics, fluids and optics equal influence despite their different task counts. If a required cell has no issued requests, the corresponding overall contrast will remain unavailable. For RQ2, we will display the component proportions, reasons for missing observations and individual numerical residuals with medians and ranges in their original units.
 
-We will present Wilson 95% intervals for individual proportions under an independent-attempt assumption. At three successes in three attempts the lower limit is approximately 0.44, illustrating the limited precision of the proposed design. If assignment and sufficient independent blocks can be verified, we will assess the weighted contrast by permuting arm labels within the actual randomized blocks. Otherwise, comparisons will remain descriptive. We will apply Holm adjustment across model-level tests if conducted. Sensitivity analyses will examine version changes, unknown outcomes, per-delivery denominators and tolerances shifted by estimated pilot measurement error.
+We will present 95% score intervals (Wilson, 1927) for individual proportions under an independent-attempt assumption. At three successes in three attempts the lower limit is approximately 0.44, illustrating the limited precision of the proposed design. If assignment and sufficient independent blocks can be verified, we will assess the weighted contrast by permuting arm labels within the actual randomized blocks. Otherwise, comparisons will remain descriptive. We will apply the sequential adjustment of Holm (1979) across model-level tests if conducted. Sensitivity analyses will examine version changes, unknown outcomes, per-delivery denominators and tolerances shifted by estimated pilot measurement error.
 
-For RQ3, we will report raw score counts, paired coverage, exact agreement and linearly weighted Cohen’s kappa separately for each dimension before adjudication. Weights are $1-|i-j|/4$ for scores $i$ and $j$. We will leave kappa undefined when expected disagreement is zero. Where sample size permits, we will use 2,000 bootstrap draws of whole clips within model-version, task and arm strata. We will report excluded pairs and suppress intervals for inadequately populated strata. We will cross-tabulate each rater's original scores against adjudicated task outcomes on jointly measurable clips. The first discordant clip in identifier order for each task will illustrate disagreements without selecting examples for visual impact.
+For RQ3, we will report raw score counts, paired coverage, exact agreement and linearly weighted kappa (Cohen, 1968) separately for each dimension before adjudication. Weights are $1-|i-j|/4$ for scores $i$ and $j$. We will leave kappa undefined when expected disagreement is zero. Agreement describes consistency between observers. It cannot establish physical accuracy when both observers share a calibration error. Where sample size permits, we will use 2,000 bootstrap draws of whole clips within model-version, task and arm strata. We will report excluded pairs and suppress intervals for inadequately populated strata. We will cross-tabulate each rater's original scores against adjudicated task outcomes on jointly measurable clips. The first discordant clip in identifier order for each task will illustrate disagreements without selecting examples for visual impact.
 
 ### 4.7 Data stewardship and reproducibility
 
@@ -128,28 +130,36 @@ We will retain original files, checksums, generation settings, native timestamps
 
 ## References
 
-Bansal et al. (2024). [VideoPhy: Evaluating Physical Commonsense for Video Generation](https://arxiv.org/html/2406.03520v1). arXiv preprint, version 1.
+Hritik Bansal, Zongyu Lin, Tianyi Xie, Zeshun Zong, Michal Yarom, Yonatan Bitton, Chenfanfu Jiang, Yizhou Sun, Kai-Wei Chang, Aditya Grover (2025). [VideoPhy: Evaluating Physical Commonsense for Video Generation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/fce2d8a485746f76aac7b5650db2679d-Abstract-Conference.html). International Conference on Learning Representations (ICLR 2025).
 
-Chen et al. (2026). [PVBench: Quantifying Physical Plausibility in Video Generation with Object-Level Physical Measurements](https://arxiv.org/html/2610.26711v1). arXiv preprint, version 1.
+Kaiwei Chen, Moran Li, Zhenye Gan, Yabiao Wang, Chengjie Wang, Kexin Zhang, Yong Liu, Jiangning Zhang (2026). [PVBench: Quantifying Physical Plausibility in Video Generation with Object-Level Physical Measurements](https://arxiv.org/abs/2610.26711v1). arXiv:2610.26711v1 [preprint].
 
-Cui et al. (2026). [PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative](https://arxiv.org/html/2611.40807v1). arXiv preprint, version 1.
+Jacob Cohen (1968). [Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit](https://doi.org/10.1037/h0026256). Psychological Bulletin, 70(4), 213–220.
 
-Gao et al. (2026). [World Models’ Last Exam in Physics](https://arxiv.org/html/2610.08791v1). arXiv preprint, version 1.
+Yakun Cui, Bocheng Zeng, Wangchenhui Wu, Hang Du, Baijia Yu, Tiantian Geng, Chenye Wang, Yuyao Zhang, Sirui Han (2026). [PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative](https://arxiv.org/abs/2611.40807v1). arXiv:2611.40807v1 [preprint].
 
-Gregorcic (2025). [Do AI-generated videos obey physics laws?](https://doi.org/10.1088/1361-6552/adfc1c). Physics Education, 60, 065001.
+Mingju Gao, Qingle Liu, Yuzhao Peng, Xinjie Lin, Ziming Qin, Zheng Jiang, Wenyi Li, Calvin Xiao, Youjie Zheng, Kaisen Yang, Qinhuai Na (2026). [World Models' Last Exam in Physics](https://arxiv.org/abs/2610.08791v1). arXiv:2610.08791v1 [preprint].
 
-Guo et al. (2025). [T2VPhysBench: A First-Principles Benchmark for Physical Consistency in Text-to-Video Generation](https://arxiv.org/html/2505.00337v1). arXiv preprint, version 1.
+Bor Gregorcic (2025). [Do AI-generated videos obey physics laws?](https://doi.org/10.1088/1361-6552/adfc1c). Physics Education, 60(6), 065001.
 
-Meng et al. (2025). [Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation](https://proceedings.mlr.press/v267/meng25c.html). Proceedings of the 42nd International Conference on Machine Learning, PMLR 267, 43781–43806.
+Xuyang Guo, Jiayan Huo, Zhenmei Shi, Zhao Song, Jiahao Zhang, Jiale Zhao (2025). [T2VPhysBench: A First-Principles Benchmark for Physical Consistency in Text-to-Video Generation](https://arxiv.org/abs/2505.00337v1). arXiv:2505.00337v1 [preprint].
 
-Motamed et al. (2025). [Do generative video models learn physical principles from watching videos?](https://arxiv.org/html/2501.09038v1). arXiv preprint, version 1.
+Sture Holm (1979). [A Simple Sequentially Rejective Multiple Test Procedure](https://www.jstor.org/stable/4615733). Scandinavian Journal of Statistics, 6(2), 65–70.
 
-Thozhiyoor et al. (2025). [Objects in Generated Videos Are Slower Than They Appear: Models Suffer Sub-Earth Gravity and Don’t Know Galileo’s Principle...for now](https://arxiv.org/html/2512.02016v1). arXiv preprint, version 1.
+Fanqing Meng, Jiaqi Liao, Xinyu Tan, Quanfeng Lu, Wenqi Shao, Kaipeng Zhang, Yu Cheng, Dianqi Li, Ping Luo (2025). [Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation](https://proceedings.mlr.press/v267/meng25c.html). Proceedings of the 42nd International Conference on Machine Learning, PMLR 267, 43781–43806.
 
-Wang (2026). [TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation](https://arxiv.org/html/2612.06538v1). arXiv preprint, version 1.
+Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos (2026). [Do Generative Video Models Understand Physical Principles?](https://openaccess.thecvf.com/content/WACV2026/html/Motamed_Do_Generative_Video_Models_Understand_Physical_Principles_WACV_2026_paper.html). Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision, 948–958.
+
+Tim Rädsch, Yuki M Asano, Hilde Kuehne, Stefan Bauer, Priyank Jaini, Robert Geirhos, Carsten T. Lüth (2026). [Physics-IQ Verified](https://arxiv.org/abs/2606.18943v1). arXiv:2606.18943v1 [preprint].
+
+Varun Varma Thozhiyoor, Shivam Tripathi, Venkatesh Babu Radhakrishnan, Anand Bhattad (2025). [Objects in Generated Videos Are Slower Than They Appear: Models Suffer Sub-Earth Gravity and Don't Know Galileo's Principle...for now](https://arxiv.org/abs/2512.02016v1). arXiv:2512.02016v1 [preprint].
+
+Zerui Wang (2026). [TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation](https://arxiv.org/abs/2612.06538v1). arXiv:2612.06538v1 [preprint].
+
+Edwin B. Wilson (1927). [Probable Inference, the Law of Succession, and Statistical Inference](https://doi.org/10.1080/01621459.1927.10502953). Journal of the American Statistical Association, 22(158), 209–212.
 
 ## Supporting materials and draft disclosures
 
-[Archive screening](R04_screening.md) · [Evidence matrix](04_evidence_matrix_batch_1.md) · [Prompt pairs](22_generation_prompts.md) · [Protocol](25_protocol.md) · [Analysis plan](26_analysis_plan.md) · [Synthetic controls](validation/Control_validation.md) · [Rubric](evaluation/RUBRIC.md) · [Reliability notebook](evaluation/Reliability_Thresholds.ipynb)
+[Archive screening](R04_screening.md) · [Evidence matrix](04_evidence_matrix_batch_1.md) · [Prompt pairs](22_generation_prompts.md) · [Protocol](25_protocol.md) · [Analysis plan](26_analysis_plan.md) · [Synthetic controls](validation/Control_validation.md) · [Rubric](evaluation/RUBRIC.md) · [Reliability notebook](evaluation/Reliability_Thresholds.ipynb) · [Reference verification and research quality plan](Reference_audit.md)
 
-The references follow the project register's abbreviated author lists and version-specific links. The review was targeted. Before submission, verify the complete bibliographic records and current publication status. AI assistance supported source organization, archive screening, code development and drafting. The authors should verify all claims and adapt the disclosure to the selected journal.
+This working protocol records a targeted review. The cited preprints are version-specific. AI assistance supported source organization, archive screening, code development and drafting. The authors retain responsibility for checking the evidence and meeting venue disclosure requirements. Model comparisons, final interpretation and journal formatting remain deferred.
