@@ -1,5 +1,7 @@
 # Research checkpoint and handoff
 
+**23 December 2026 · Archive follow-up.** The owner requested a targeted review of the five previously selected Drive exports. See the [observations](research/39_archive_focus.md) and [sampling table](research/data/archive_focus.csv). Run `python -B research/tools/archive_focus.py` from the repository root. The [updated verification log](research/R07_build_log.md) includes the checks. Independent review remains open. Keep the practice answers hidden until both readers have recorded their own landmark and visibility judgments.
+
 **21 December 2026 · Documentation update.** Per owner instruction, no video inspection or generation in this checkpoint. Run `python -B research/tools/document_check.py` from the repository root to verify public records. The [run log](research/R07_build_log.md) lists commands, tests, section counts and checksums. The [review](research/R12_peer_review_report.md) and [responses](research/R13_revision_matrix.md) are internal simulations. The [draft package](research/R14_submission_package.md) has not been submitted.
 
 The archive review answers a feasibility question. All 62 exports lacked at least one requirement for the planned comparison. The experiment still needs traceable model requests, independent ratings and measurements. The [research index](research/README.md) links the source materials.

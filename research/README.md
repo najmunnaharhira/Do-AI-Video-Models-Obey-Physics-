@@ -1,5 +1,7 @@
 # Do AI Video Models Obey Physics?
 
+**23 December 2026 · [Five selected Drive exports](39_archive_focus.md).** A closer review of the archived phone, ambulance, rain, wall exercise and coffee sequences adds timestamps and measurement limits. All five remain practice examples.
+
 **21 December 2026 · Documentation checkpoint.** The pilot videos were excluded from this update at the project owner's request. Issuance remains unknown. The results below refer only to historical archive screening. See the [updated manuscript](37_manuscript.md) and [classroom exercise with answer key](teaching_activity.md).
 
 | Prompt pack phase | Current artifacts and decision |

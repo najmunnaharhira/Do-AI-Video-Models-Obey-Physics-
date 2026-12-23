@@ -1,5 +1,7 @@
 # Revision record and point-by-point response
 
+**23 December 2026 · Revision 0.4, REV-02 and REV-03.** The [follow-up](39_archive_focus.md) adds denser sampling of selected intervals and disambiguates the five practice examples from the group of similar pours. The archive manuscript now identifies post-screening selection and reports the observations in Methods and Results. The original revision 0.3 is preserved in commit b58c301. This follow-up used the same review process, so independent verification remains open.
+
 Internal responses to the [simulation](R12_peer_review_report.md) only. The comparison baseline is commit `2ec332b`, file `research/37_manuscript.md`. Owners are proposed roles. No correspondence has been sent.
 
 | ID and severity | Response and revision from baseline to revision 0.3 | Evidence and remaining verification | Owner and state |

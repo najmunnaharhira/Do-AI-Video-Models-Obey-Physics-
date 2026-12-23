@@ -1,6 +1,6 @@
 # Can an existing video archive support a controlled physics comparison?
 
-Internal feasibility manuscript · revision 0.3 · 21 December 2026
+Internal feasibility manuscript · revision 0.4 · 23 December 2026
 
 ## Abstract
 
@@ -18,9 +18,13 @@ Gregorcic compares recorded and generated falls in a classroom activity (P010). 
 
 We assessed an archive of 62 MP4 exports for a proposed study of physics in generated video. The planned design compares plain and law-cued text prompts across eleven mechanics, fluids and optics tasks. The screening unit was the exported file. An AI-assisted review used half-second sampling with compact contact sheets for 34 files and generally five-second sampling for 28 files viewed through Drive. Candidate intervals received closer inspection. Eligibility required a recognizable target event with the observations necessary for its task-specific outcome, together with traceable experimental conditions for the comparative analysis. We recorded the reason for each disposition and checked visually similar shots for reuse.
 
+After screening, we deliberately selected five examples for annotation practice. We resampled each export across its duration and examined shorter intervals around candidate events. The [sampling record](39_archive_focus.md) distinguishes repeated views from independent observations. We used this exploratory review to assess which landmarks could be followed.
+
 ## Results
 
 The ten folders contained 62 distinct file hashes and approximately 33 minutes of playback. The screen identified zero exports eligible for the planned paired comparison. Five edits contained a visually similar coffee-pouring shot. Although the stream was visible, the opaque receiving cup hid the change in liquid level. A rain sequence showed surface water against an illuminated sign, and a vehicle passed behind another sign. These sequences support exercises in identifying unobservable endpoints and temporary occlusion. The number of independent generations could not be determined from the exports.
+
+In the selected pour, a thin stream was visible at 52.033 s and was no longer apparent by 52.133 s. The mug obscured the receiving level throughout. In the vehicle sequence the front of the ambulance emerged before the wheel hub became clearly visible. The other three examples showed a stylus crossing a phone display, streaks over a moving image of a sign and a person performing wall-supported movements. These observations clarified which landmarks a reader could follow. They left the original eligibility decisions unchanged.
 
 ## Discussion
 

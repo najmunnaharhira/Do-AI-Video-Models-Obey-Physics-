@@ -11,6 +11,7 @@ R07–R12 · preliminary review of the archive manuscript. This is an internal a
 | C015 · synthetic checks | [Control table](R05_pilot_report.md) and tools/checkpoint.py | Arithmetic verification. No claim of human reliability or generator performance. |
 | C016 · teaching, observability and prompt precedents | P010 publisher summary, P006 Fig. 1, P004 §4.2 in the [literature audit](R10_literature_audit.md) | Grounds related work only. The introductory and discussion examples are proposed uses. |
 | C017 · eleven proposed scenes and two prompts each | [Task bank](21_data_or_stimulus_spec.md), [verification](R07_build_log.md) | Design counts alone. The abstract uses C011–C013, with approximately 33 minutes calculated as 1,994.972 / 60 rounded to whole minutes in Results. |
+| C018 · five post-screening cases | [Time-coded observations](39_archive_focus.md), [sampling log](data/archive_focus.csv) and [checks](R07_build_log.md) | Visibility and support conditions only. Single AI-assisted reading. ARCH-055 is the only member of the earlier coffee cluster in this subset. |
 
 ## Review issues
 

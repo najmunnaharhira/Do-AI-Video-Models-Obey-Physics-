@@ -6,6 +6,7 @@ This project asks how often text-to-video systems produce a physics demonstratio
 
 | To explore | Start here |
 |---|---|
+| Five selected Drive videos | [Time-coded analysis](research/39_archive_focus.md) and [sampling data](research/data/archive_focus.csv) |
 | Archive findings | [Feasibility manuscript](research/37_manuscript.md) and [evidence ledger](research/R07_claim_ledger.md) |
 | Classroom use without videos | [Student exercise and answer key](research/teaching_activity.md) |
 | Study design | [Literature review](research/06_thematic_review.md), [protocol](research/25_protocol.md) and [precision](research/R05_power_or_precision.md) |

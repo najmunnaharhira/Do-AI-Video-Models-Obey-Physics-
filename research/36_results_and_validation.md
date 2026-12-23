@@ -6,12 +6,14 @@
 
 ## Clips to use in a practice session
 
+The [focused recheck](39_archive_focus.md) extends these practice windows and clarifies the phone and coffee landmarks.
+
 | Representative and playback time | Rater exercise | Limit on interpretation |
 |---|---|---|
-| [ARCH-055](https://drive.google.com/file/d/1q48shbimpmr5NVSqOyf7zuXmmMpsXVJa/view?t=51s) · 51.17–52.00 s | Follow coffee from the spout to the cup. Mark where the caption obscures the stream or rim and where the stream stops. | Closest to F01. The opaque mug conceals its liquid level. Accumulation remains unobservable. |
+| [ARCH-055](https://drive.google.com/file/d/1q48shbimpmr5NVSqOyf7zuXmmMpsXVJa/view?t=51s) · 51.17–52.25 s | Follow coffee from the spout to the cup. Mark where the caption overlaps the stream and when the stream is last visible. | Closest to F01. The opaque mug conceals its liquid level. Accumulation remains unobservable. |
 | [ARCH-028](https://drive.google.com/file/d/1i7MmTPsGIZR1EnFoqmRIAzmyQUV-0RW3/view?t=21s) · 21–23 s | Track foreground water streaks relative to the digits. Mark changes in apparent shape. | The water is on a surface. F02 requires detachment from a tip, descent and contact with a pool. The shot also lacks the rays and normal needed for O03. |
 | [ARCH-026](https://drive.google.com/file/d/1A_3UCDb7MaHuUkI3swGx2Ee4mtISDcBd/view?t=15s) · 15–16.7 s | Trace the vehicle as it passes behind the sign. Mark the occlusion boundary and stop at the cut. | Useful for object permanence. Flashing lights and perspective complicate the shadow geometry required by O02. |
-| [ARCH-003](https://drive.google.com/file/d/1zMqx2LAkH-AN5UsIcRuQnHdcp2B7r1cN/view?t=10s) · 10–12.5 s | Follow a phone corner through a finger crossing. Compare the two raters’ last confident frames. | Hand-driven motion cannot establish free fall or a projectile trajectory. |
+| [ARCH-003](https://drive.google.com/file/d/1zMqx2LAkH-AN5UsIcRuQnHdcp2B7r1cN/view?t=10s) · 10–12.5 s | Follow the stylus tip relative to the phone bezel. Compare the two raters’ last confident frames. | Hand-driven motion cannot establish free fall or a projectile trajectory. |
 | [ARCH-051](https://drive.google.com/file/d/1Kiq3JU5GPtzbKYXT3zqCOyJ-bKiPlyUX/view?t=3s) · 3–10 s | Inspect hand contact with the wall during body movement. Mark visible contact, separation and uncertain intervals. | Muscle forces and wall support prevent a passive pendulum interpretation. |
 
 These five examples were selected after screening. Their role is to practice annotation. Each rater should view the original export independently before seeing suggested labels. Preserve the individual records, discuss discrepancies and revise ambiguous instructions before a separate pilot. No human scores have been collected.

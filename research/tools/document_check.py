@@ -53,7 +53,7 @@ def report():
     out.extend(["",f"{len(refs)} references and {md.count('![')} embedded Markdown figures. Native Markdown review only.",
                 "", "## Run results", "", "Commands below use the research directory."])
     for args in [("-m","unittest","discover","-s","tools","-p","test_*.py","-v"),
-                 ("tools/checkpoint.py",), ("tools/precision.py",),
+                 ("tools/checkpoint.py",), ("tools/precision.py",), ("tools/archive_focus.py",),
                  ("tools/outcomes.py","yields","data/attempts.csv"),
                  ("tools/outcomes.py","ratings","data/ratings.csv")]:
         stdout, stderr = run(*args)
@@ -61,7 +61,8 @@ def report():
     out.extend(["","## SHA-256 of draft text and inputs","",
                 "UTF-8 with BOM removed and line endings normalized to LF. These identify the working files at execution.","","~~~text"])
     paths = ["37_manuscript.md","teaching_activity.md","R04_raw_manifest.json",
-             "data/archive_screening.json","data/proposed_order.json","data/pilot_order.json",
+             "data/archive_screening.json","data/archive_focus.csv","39_archive_focus.md",
+             "data/proposed_order.json","data/pilot_order.json",
              "data/attempts.csv","data/ratings.csv","data/measurements.csv",
              *sorted(str(p.relative_to(ROOT).as_posix()) for p in (ROOT/"tools").glob("*.py"))]
     for path in paths:

@@ -1,0 +1,6 @@
+asset_id,bytes,width,height,source_fps,video_seconds,overview_fps,overview_samples,focus_start,focus_end,focus_fps,focus_samples,extra_samples,task,limitation
+ARCH-003,27993194,720,1280,60,22.982,0.35,9,9.5,13,2,7,3,M01,hand support
+ARCH-026,23734335,720,1280,60,25.782,0.30,8,14.75,17.25,4,10,11,O02,multiple lights and occlusion
+ARCH-028,21777245,720,1280,60,23.167,0.34,8,20.5,23.173,2,6,5,F02,no identifiable detachment and impact
+ARCH-051,26888286,1080,1920,30,25.433333,0.30,8,2,12,1,10,5,M03,active supported motion
+ARCH-055,83806204,720,1280,30,82.533333,0.12,10,50.75,52.5,4,7,12,F01,receiving level hidden
