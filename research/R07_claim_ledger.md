@@ -15,6 +15,8 @@ R07–R12 · preliminary review of the archive manuscript. This is an internal a
 
 ## Review issues
 
+**Draft 3 crosswalk.** The [full manuscript](Physics_Manuscript.md) uses C011–C012 in the abstract and §4.1, C013 and C018 in §5, and C018 in the discussion. The 179.90 s total rounds the video-track sum of 179.897666 s. The 119 presentations sum 43, 40 and 36, including repeat views. The proposed classroom use is an inference with no learning outcome. The [reference audit](Reference_audit.md) covers the full manuscript's background. Its synthetic control results have a separate [validation record](validation/Control_validation.md).
+
 - REV-01, critical for the main question. Original prompts and failed requests are missing. Use prospective records to establish both arms and their denominators.
 - REV-02, major. Frame subsampling can miss brief events. The manuscript now reports the two screening modes and the number of files covered by each. Obtain independent verification before finalizing eligibility claims.
 - REV-03, major. Multiple edited exports can share footage. The manuscript identifies the five-file cluster. Avoid treating it as five independent trials.

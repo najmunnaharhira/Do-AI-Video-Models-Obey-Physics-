@@ -1,5 +1,9 @@
 # Do AI Video Models Obey Physics?
 
+**Draft 3 · 23 December 2026** — [Read the full manuscript](research/Physics_Manuscript.md) · [Word document](research/Physics_Manuscript.docx) · [Research checkpoint](research/33_weekly_tracker.md)
+
+Table 2 brings the five selected archive cases together. The coffee stream can be followed, but the opaque mug hides the level needed to judge accumulation. This distinction between observing an event and measuring its outcome guides the proposed experiment.
+
 This project asks how often text-to-video systems produce a physics demonstration that can be measured and meets a stated criterion. The planned replication compares plain prompts with prompts that add one sentence about the physical law.
 
 **Current evidence.** A feasibility screen of 62 historical exports identified no files meeting all requirements for a controlled comparison. The archive cannot establish a model error rate. The 24 pilot slots and 264 main slots are design counts. No pilot or main-study estimates are reported here.

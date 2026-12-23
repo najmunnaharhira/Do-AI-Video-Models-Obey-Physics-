@@ -1,5 +1,19 @@
 # How precisely could the study estimate a prompt effect?
 
+## Matched requests and delivery sensitivity
+
+The archive has no request denominator. The scenarios below use assumptions only. Treat each task repetition as a pair of separate requests. Suppose each arm has delivery probability d and half of delivered outputs meet the usable-output criterion. Each binary outcome then has probability p = d/2. If within-pair outcome correlation is r and different pairs are independent, the variance of the weighted difference is 2p(1 − p)(1 − r)S/n, where S is the sum of squared task weights below. This is a sensitivity calculation under equal marginal rates.
+
+| Delivery assumption | Pairs per task per model | r = −0.25 | r = 0 | r = 0.50 |
+|---|---:|---:|---:|---:|
+| 60% | 3 | ±25.4 | ±22.8 | ±16.1 |
+| 90% | 3 | ±27.6 | ±24.7 | ±17.5 |
+| 100% | 3 | ±27.8 | ±24.8 | ±17.6 |
+
+Approximate 95% half-widths are in percentage points. Lower delivery reduces variance here because the assumed success probability moves away from 0.5. It also leaves fewer clips to measure. This calculation does not establish a benefit from failed requests. At 90% delivery and zero correlation, increasing from three to twelve pairs per task reduces the projected half-width from 24.7 to 12.4 points. The [audit script](tools/archive_audit.py) prints all nine scenarios across three sample sizes. Neither pairing nor correlation is established by the five cases.
+
+## Repetition within one arm
+
 Planning note for the [analysis plan](26_analysis_plan.md). These calculations use the proposed allocation only. The pilot has one planned request per provider, task and arm. It tests feasibility and cannot estimate repeatability within those cells.
 
 The target for one model is the difference in usable-output proportions (detailed minus plain), averaged equally over domains and then equally over tasks within each domain. The three domains contain five mechanics, three fluid and three optics tasks. Assume all requests are issued, with known binary outcomes. Set both arm probabilities to 0.5 for maximum marginal variance. Assume independent tasks and arms. Within each model, task and arm, allow repeated outputs to have a common correlation ρ.

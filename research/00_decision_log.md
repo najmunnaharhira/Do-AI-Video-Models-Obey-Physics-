@@ -1,5 +1,7 @@
 # Decision log
 
+D009 — 23 December 2026. The owner authorized review of five selected Drive exports and publication of project updates. This supersedes D008's pause on footage review for these cases only. The follow-up remains exploratory. No pilot slot, rating or calibration threshold was populated. The two schedules remain alternatives pending an owner decision. See the [checkpoint](33_weekly_tracker.md).
+
 Version 0.1 · P00/P01 · append subsequent entries with the superseded ID and reason.
 
 | ID | Date | Decision | Basis and boundary | Revisit when |

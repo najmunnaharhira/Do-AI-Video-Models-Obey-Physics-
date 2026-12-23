@@ -1,5 +1,7 @@
 # Which footage can the study use?
 
+**Draft 3 update.** See [Table 2 and the discussion](Physics_Manuscript.md) for the five-case synthesis. A missing physical observation and missing request history are separate barriers. Even a recovered prompt would not reveal the hidden coffee level. Recovering the missing observations would still leave the per-request denominator unresolved.
+
 20 December 2026 · DS001 · P10 archive feasibility review
 
 **The screen covered 62 exports from ten folders, totaling about 33 minutes 15 seconds. Zero files qualified for the planned model-by-prompt comparison.** The archive does provide material for teaching raters to recognize occlusion, repeated footage and missing measurements. The denominator here counts exported files. A model success rate would require the original generation requests.

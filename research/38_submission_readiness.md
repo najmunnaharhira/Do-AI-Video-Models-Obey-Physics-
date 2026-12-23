@@ -1,5 +1,7 @@
 # Publication fit, integrity and readiness
 
+**23 December 2026 · Draft 3 review.** The [integrated manuscript](Physics_Manuscript.md) includes a five-case evidence table, its sampling limitations and a separate prospective design. The [milestone register](33_weekly_tracker.md) lists the remaining decisions. The archive supports a feasibility paper. Empirical conclusions about prompt effects remain blocked. Select one manuscript route before submission to avoid duplicate reporting.
+
 P10 and R01/R07–R14 · 10 December 2026 · no empirical manuscript ready for submission. Internal prospective design review only. No independent peer review, decision letter or submission has occurred.
 
 | Route | Evidence and audience | Decision |

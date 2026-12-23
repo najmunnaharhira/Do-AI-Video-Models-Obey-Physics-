@@ -1,5 +1,7 @@
 # Revision record and point-by-point response
 
+**Draft 3 · Full manuscript · 23 December 2026.** Compared with revision 65bd745, the full paper now states the negative eligibility finding in the abstract, identifies post-screening selection in §4.1, gives time-coded observations in Table 2 and discusses bias in §7. REV-01 and REV-03 remain bounded by the original archive. REV-02 still needs independent source review. The [paired precision scenarios](R05_power_or_precision.md) extend REV-05 without selecting a sample size. REV-04 remains with the authors. This is a self-review.
+
 **23 December 2026 · Revision 0.4, REV-02 and REV-03.** The [follow-up](39_archive_focus.md) adds denser sampling of selected intervals and disambiguates the five practice examples from the group of similar pours. The archive manuscript now identifies post-screening selection and reports the observations in Methods and Results. The original revision 0.3 is preserved in commit b58c301. This follow-up used the same review process, so independent verification remains open.
 
 Internal responses to the [simulation](R12_peer_review_report.md) only. The comparison baseline is commit `2ec332b`, file `research/37_manuscript.md`. Owners are proposed roles. No correspondence has been sent.

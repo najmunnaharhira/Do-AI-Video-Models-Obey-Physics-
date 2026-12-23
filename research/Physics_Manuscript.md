@@ -1,6 +1,10 @@
-# Do AI video models obey physics? Testing whether explicit physical cues improve the yield of usable demonstrations
+# Measuring physics in generated video
 
-*Working research protocol · Reference and design review · Draft 2 · 22 December 2026*
+*Archive feasibility study and proposed prompt comparison · Draft 3 · 23 December 2026*
+
+## Abstract
+
+Can a video show a physical process clearly enough to test it? We screened 62 edited exports for a recognizable task, the observations needed to evaluate it and a traceable generation request. None met all three requirements. A closer analysis of five selected cases showed why the distinction matters. A coffee stream was visible while the receiving level was hidden. A vehicle emerged from behind a sign before its wheel hub could be tracked. These cases suggest specifying the observable endpoint and the tracking landmark before scoring. We describe a separate experiment comparing ordinary prompts with prompts that add a physical cue. The archive cannot estimate the effect of that cue.
 
 ## 1. Introduction
 
@@ -55,6 +59,8 @@ Each scene represents one specified task. Repeated requests estimate variation i
 We distinguish three sources of evidence. First, we screened an existing archive to assess whether the materials could support a controlled comparison. Second, we evaluated the measurement procedures on synthetic videos with known reference behavior. Third, we designed a prospective experiment with paired text prompts. The archive screening and automated control analyses are complete. The prospective protocol remains open for pilot calibration. We report no model-comparison outcomes in this draft.
 
 The archive comprised 62 MP4 exports from ten folders. An AI-assisted review used half-second sampling and contact sheets for 34 files and generally five-second sampling for 28 files viewed through Drive. Candidate intervals received closer inspection. We checked the target event, visibility of the required observations, request provenance and possible reuse of shots. No export met all criteria for the controlled comparison. Distinct file hashes could not establish independent generation attempts. We therefore retain the archive for feasibility and rater training only.
+
+After screening, we selected five exports for annotation practice. One AI-assisted reviewer sampled each export across its duration and then inspected shorter intervals at higher temporal or spatial resolution. We recorded visible landmarks, obstructions and changes of shot. The task labels in the results indicate the question we asked of each clip. The original prompts are unknown.
 
 ### 4.2 Prospective requests and randomization
 
@@ -127,6 +133,34 @@ For RQ3, we will report raw score counts, paired coverage, exact agreement and l
 ### 4.7 Data stewardship and reproducibility
 
 We will retain original files, checksums, generation settings, native timestamps, raw coordinate exports and decision histories. The custodian will keep the mapping between masked clips and issued requests private. Provider conditions governing benchmarking, storage and redistribution will be reviewed before collection and release. The present design evaluates generated media and includes no student learning outcomes. Any subsequent study involving learners will require a separate institutional determination.
+
+## 5. Archive results
+
+The five selected video tracks totaled 179.90 seconds. The review comprised 43 overview samples, 40 samples from focused intervals and 36 additional views. These 119 presentations include repeated timestamps. The unit of review remained the export. The closer inspection left the initial eligibility decisions unchanged.
+
+**Table 2. Visibility limits in the five selected archive cases**
+
+| Export and task | Observation in playback seconds | Why the endpoint is unavailable |
+|---|---|---|
+| ARCH-003 · M01 | At 11.00–11.50 the stylus moves across a phone held in one hand. | The phone never enters a visible free fall in this interval. |
+| ARCH-026 · O02 | The front wheel hub is obscured at 15.55 and visible again by 16.30. | The vehicle moves among several lights. No isolated lamp and shadow can be tracked. |
+| ARCH-028 · F02 | At 21.50–22.00 a streak overlaps a numeral as the sign shifts in the image. | Neither detachment from a tip nor impact on a pool can be identified. |
+| ARCH-051 · M03 | At 3.00–4.00 the elbows extend while the hands stay near the wall. | Active support precludes a passive pendulum measurement. |
+| ARCH-055 · F01 | A thin stream is visible at 52.033. By 52.133 no connecting stream is apparent. | The opaque mug hides the receiving level. The time at which flow ceased remains uncertain. |
+
+For the coffee sequence, the visible stream addresses where liquid appears to travel. The criterion requires evidence of accumulation in the receiving vessel. Even with the original prompt in hand, that endpoint would remain unresolved. The five selected exports include only one representative of a recurring coffee sequence seen in five edits.
+
+## 6. Discussion
+
+Two decisions affect what a reviewer can infer. First, a landmark must correspond to the measurement. In the ambulance scene, a reviewer following the front bumper would mark the vehicle as visible before a reviewer following the wheel hub. Both observations could be accurate. A tracking rule should name the landmark and preserve gaps when it is hidden.
+
+Second, the recording must reveal the variable in the criterion. A narrow sampling interval clarifies when a stream becomes difficult to see, but it cannot reveal a liquid level behind an opaque wall. A teacher could ask students to redesign the scene with a transparent vessel and a fixed side view, then explain which observation would support accumulation. This exercise has not been evaluated with students.
+
+The proposed comparison separates delivery, observability and agreement with a physical criterion. A cue could change how the scene is framed and thereby change which outputs can be measured. Reporting only agreement among measurable clips would conceal that change.
+
+## 7. Limitations and conclusion
+
+The reviewer knew why these examples had been selected. Sampling can miss brief events, and repeated edits may share source material. The time labels describe the rendered exports. They do not establish real elapsed time in the depicted scene. No independent human ratings were available. The archive supports a practical recommendation to name the endpoint and check its visibility before judging physical consistency. Model rankings, prompt effects and their uncertainty remain unestimated.
 
 ## References
 

@@ -4,6 +4,8 @@
 
 ## Candidate files
 
+The [full manuscript](Physics_Manuscript.md) and [Word version](Physics_Manuscript.docx) form one draft with an archive section and a prospective protocol. The shorter teaching paper below shares its evidence. Choose one route and adapt the cover note accordingly. The [build record](R07_build_log.md) contains the Word file checksum. No author consent or final submission decision is implied.
+
 - [Manuscript](37_manuscript.md) and [classroom supplement](teaching_activity.md). Check version, citations, venue length and formatting after scientific review.
 - [Evidence ledger](R07_claim_ledger.md), [screening report](36_results_and_validation.md) and [reproducibility notes](R06_reproducibility.md). Check sharing rights at file level before supplying any supplement.
 - [Review responses](R13_revision_matrix.md) are internal. Keep separate from any future editor correspondence. The [build record](R07_build_log.md) identifies the draft files.

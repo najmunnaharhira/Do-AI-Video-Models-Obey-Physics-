@@ -1,5 +1,7 @@
 # Can an existing video archive support a controlled physics comparison?
 
+This short teaching paper accompanies the [integrated manuscript](Physics_Manuscript.md). Both draw on the same archive. Their counts must not be combined.
+
 Internal feasibility manuscript · revision 0.4 · 23 December 2026
 
 ## Abstract
